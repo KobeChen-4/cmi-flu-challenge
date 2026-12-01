@@ -44,12 +44,14 @@
 <p class="sub">CMI-Flu Prediction Challenge · Ay Lab, La Jolla Institute for Immunology · work in progress · last updated 2026-12-01</p>
 <p class="links">
   <a class="primary" href="https://github.com/KobeChen-4/cmi-flu-challenge">Code on GitHub</a>
+  <a href="https://github.com/KobeChen-4/cmi-flu-challenge/blob/main/part2/release_best/README.md">Part 2 write-up</a>
+  <a href="https://github.com/KobeChen-4/cmi-flu-challenge/blob/main/part2/analysis/SUMMARY.md">Part 2 status</a>
   <a href="https://github.com/KobeChen-4/cmi-flu-challenge/blob/main/part1/README.md">Part 1 write-up</a>
 </p>
 
 <div class="status">
-  <div class="card"><b>Part 1 <span class="pill done">closed</span></b>7 tasks, closed 2026-10-06. Submitted. Code and write-up are public in the repository.</div>
-  <div class="card"><b>Part 2 <span class="pill open">open</span></b>3 tasks, open until 2027-01-19. Entries submitted; code will be published once the challenge closes.</div>
+  <div class="card"><b>Part 2 <span class="pill open">open</span></b>3 tasks, open until 2027-01-19. Current best public leaderboard 0.646. Code, formulas and the full working record are public in the repository.</div>
+  <div class="card"><b>Part 1 <span class="pill done">closed</span></b>7 tasks, closed 2026-10-06. Submitted; public leaderboard 0.341. Code and write-up are public in the repository.</div>
 </div>
 
 <h2>The question</h2>
@@ -67,6 +69,18 @@
   <li><time>2026-11-20</time><b>Reproducible release.</b> One script rebuilds the current best entry from the raw tables, with identical rankings on all three columns.</li>
 </ol>
 
+<h2>Part 2: the current entry</h2>
+<p>Part 2 asks for the day-28 antibody titre (HAI) of the 40 test donors. The public board shows the mean of Tasks 3.1 and 3.2, so with one column held fixed the other can be read off exactly.</p>
+<table>
+  <thead><tr><th>Column</th><th>Model</th><th>Leave-one-study-out</th><th>Public board (decoded)</th></tr></thead>
+  <tbody>
+    <tr><td>3.1</td><td>Ridge on 15 baseline summaries, trained on a <em>relational</em> target (each person's own vaccine strains: 3,314 people, 46 studies), blended with a reversed historical-strain baseline</td><td class="n">+0.57 for the ridge (36 studies); the reversed term has no support in training data</td><td class="n">+0.54</td></tr>
+    <tr><td>3.2</td><td>One explicit linear formula on log2 titres (11 baseline features)</td><td class="n">+0.58 (26 studies, all positive), vs +0.59 for the fitted ridge</td><td class="n">+0.75</td></tr>
+    <tr><td>3.3</td><td>Rank-averaged ridge / elastic net / random forest / gradient boosting on the day-365 target</td><td class="n">+0.68 (8 studies, all positive)</td><td class="n">scored only after the challenge</td></tr>
+  </tbody>
+</table>
+<p>Reading the 3.2 coefficients: broad, even baseline immunity (high weakest strain, low spread) predicts a high day-28 titre, and people already high against this year's vaccine strains gain less. Training data support the model; the exact coefficient values and the reversed term in 3.1 were chosen on the public board, and the repository says so next to every number. Other Part 2 work: a sequence-distance model of each person's antibody landscape (validated at the ~2-fold assay noise floor, but it did not improve any task), and a leave-one-study-out simulation of the RMSE track.</p>
+
 <h2>Results so far</h2>
 <p>Cross-validation is <strong>leave-one-study-out</strong>: hold out a whole study, remove its people from training, score each study separately, average. That is the number the modelling decisions were made on.</p>
 <table>
@@ -80,7 +94,7 @@
     <tr><td>3.2 (Part 2)</td><td>HAI titre, 12 strains, day 28</td><td class="n">+0.58 – 0.62 (26 studies, all 26 positive)</td></tr>
   </tbody>
 </table>
-<p>Public leaderboard: Part 1 <strong>0.341</strong>; Part 2 current best <strong>0.646</strong>.</p>
+<p>Public leaderboard: Part 2 current best <strong>0.646</strong>; Part 1 <strong>0.341</strong>.</p>
 <div class="note"><strong>How to read the leaderboard numbers.</strong> The public board covers about 12 donors. A random ranking has a public Spearman standard deviation near 0.3, and two rankings that agree at ρ = 0.96 landed 0.19 apart. Part of the Part 2 score came from steering on that board, and that part is reported as such. The Part 1 precedent: my mentor's entry, steered on the public board, rose to 0.66 public and scored 0.02 on the private board. Cross-validation is the evidence I rely on. Part 2's private result is known only after 2027-01-19.</div>
 
 <h2>What this project has shown</h2>
@@ -95,7 +109,7 @@
 </table>
 
 <h2>Reproducibility</h2>
-<p>Part 1 is reproducible from the raw challenge files: <code>part1/scripts/check_data.py</code> verifies the data by checksum, seeds are fixed, and every notebook keeps its outputs so results can be read without running anything. The challenge data is not redistributed. Part 2 follows the same layout and will be added when the challenge closes.</p>
+<p>Part 1 is reproducible from the raw challenge files: <code>part1/scripts/check_data.py</code> verifies the data by checksum, seeds are fixed, and every notebook keeps its outputs so results can be read without running anything. The challenge data is not redistributed. Part 2 is rebuilt from the raw tables by a single script (<code>part2/release_best/run.py</code>, numpy and pandas only, about a second) and reproduces the submitted rankings on all three columns.</p>
 
 <h2>Credits and scope</h2>
 <p>The challenge is organised by the CMI-x consortium (La Jolla Institute for Immunology) and hosted on Kaggle; the data and task definitions are theirs. This work was carried out in the Ay Lab with my mentor, whose Part 1 reference implementation and the organisers' benchmark serve as comparison points.</p>

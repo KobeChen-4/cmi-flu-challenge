@@ -1,11 +1,8 @@
 # Challenge data is NOT redistributed here -- see part1/data/README.md.
 part1/data/*
 !part1/data/README.md
-data/
-
-# Part 2 is still open (closes 2027-01-19). The code is organised in part2/ but held
-# back from the public repo until the challenge closes. To publish it, delete the next line.
-part2/
+part2/data/*
+!part2/data/README.md
 
 # local
 .venv/

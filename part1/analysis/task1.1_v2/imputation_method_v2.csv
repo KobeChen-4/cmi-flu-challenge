@@ -1,0 +1,17 @@
+feature,category,n_missing,regime,rho,sd_ratio,method
+cyto_IL13,study-driven,33,B_whole_study,0.771,0.86,mice
+cyto_TNFA,study-driven,28,B_whole_study,0.733,0.892,mice
+cyto_MCP1,scattered,1,A_scattered,0.732,0.883,mice
+cyto_IL8,study-driven,50,B_whole_study,0.712,0.909,mice
+cyto_IL4,study-driven,27,B_whole_study,0.707,1.03,mice
+cyto_VEGFA,study-driven,38,B_whole_study,0.7,0.7,mice
+cyto_IL1B,study-driven,43,B_whole_study,0.666,0.691,mice
+cyto_IFNG,study-driven,16,B_whole_study,0.662,0.72,mice
+cyto_GMCSF,scattered,4,A_scattered,0.64,0.849,mice
+cyto_IL12p70,study-driven,32,B_whole_study,0.637,0.78,mice
+cyto_IP10,scattered,0,A_scattered,0.617,0.717,mice
+cyto_IL15,study-driven,57,B_whole_study,0.444,0.807,0.5
+cyto_MIP1A,study-driven,39,B_whole_study,0.393,0.698,0.5
+cyto_IL10,scattered,34,A_scattered,0.392,0.368,0.5
+cyto_IL6,study-driven,41,B_whole_study,0.392,0.326,0.5
+cyto_MIP1B,scattered,6,A_scattered,0.385,0.899,0.5

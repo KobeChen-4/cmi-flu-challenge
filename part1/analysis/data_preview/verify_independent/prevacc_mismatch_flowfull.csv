@@ -1,0 +1,974 @@
+participant_id,key,pre,rawmean,study_accession
+SDY1086.SUB192900,"Plasmacytoid_DCs || hCD3E-, hCD19-, hMS4A1-, hNCAM1-, hCD14-, hHLA-DRA+, hIL3RA+, hITGAX-, hCD80+ || percentage",0.1357,0.13574999999999998,SDY1086
+SDY1086.SUB192905,"Plasmacytoid_DCs || hCD3E-, hCD19-, hMS4A1-, hNCAM1-, hCD14-, hHLA-DRA+, hIL3RA+, hITGAX-, hCD80+ || percentage",0.0824,0.08245,SDY1086
+SDY1086.SUB192915,"Plasmacytoid_DCs || hCD3E-, hCD19-, hMS4A1-, hNCAM1-, hCD14-, hHLA-DRA+, hIL3RA+, hITGAX-, hCD80+ || percentage",0.2169,0.21695,SDY1086
+SDY1086.SUB192920,"Plasmacytoid_DCs || hCD3E-, hCD19-, hMS4A1-, hNCAM1-, hCD14-, hHLA-DRA+, hIL3RA+, hITGAX-, hCD80+ || percentage",0.2295,0.459,SDY1086
+SDY1086.SUB192923,"Basophils || hCD3E-, hCD19-, hMS4A1-, hNCAM1-, hHLA-DRA-, hIL3RA+ || percentage",0.0123,0.01235,SDY1086
+SDY1086.SUB192925,"Basophils || hCD3E-, hCD19-, hMS4A1-, hNCAM1-, hHLA-DRA-, hIL3RA+ || percentage",0.0176,0.01765,SDY1086
+SDY1086.SUB192927,"Activated_B_cells || hCD3E-, hCD19+, hMS4A1+, hIGHD-, hTFRC+ || percentage",1.2587,1.2586499999999998,SDY1086
+SDY1086.SUB192927,"Basophils || hCD3E-, hCD19-, hMS4A1-, hNCAM1-, hHLA-DRA-, hIL3RA+ || percentage",0.0152,0.01515,SDY1086
+SDY1086.SUB192928,"Basophils || hCD3E-, hCD19-, hMS4A1-, hNCAM1-, hHLA-DRA-, hIL3RA+ || percentage",0.0993,0.09935,SDY1086
+SDY180.SUB119262,"CD8_Tcm_(central_memory) || sing/CD45+/CD3+/CD8/CM,Freq. of,CD8 || cells/ul",1.131,1.13105,SDY180
+SDY180.SUB119262,"Memory_class_switched_B_cells || sing/WBC/CD19+SCC/CD19+/nQ3: CD27+,, IgD-,Freq. of,CD19+ || cells/ul",24.2869,24.28685,SDY180
+SDY180.SUB119262,"Tfh_(CXCR5plus_CD4_T_cells) || sing/CD45+/CD3+/CD4/TFH/Q2: CCR6+,, CXCR3+,Freq. of,TFH || cells/ul",10.5344,10.53445,SDY180
+SDY180.SUB119262,"Th1_CXCR3plus_CD4_T_cells || sing/CD45+/CD3+/CD4/TFH/1,Freq. of,TFH || cells/ul",10.4621,10.462150000000001,SDY180
+SDY180.SUB119265,"B_cells || sing/WBC/CD19+SCC/CD19+/nQ4: CD27-,, IgD-,Freq. of,CD19+ || cells/ul",41.0224,41.02245,SDY180
+SDY180.SUB119265,"Tfh_(CXCR5plus_CD4_T_cells) || sing/CD45+/CD3+/CD4/TFH/Q2: CCR6+,, CXCR3+,Freq. of,TFH || cells/ul",10.9307,10.93065,SDY180
+SDY180.SUB119265,"Th1_CXCR3plus_CD4_T_cells || sing/CD45+/CD3+/CD4/TFH/1,Freq. of,TFH || cells/ul",30.3865,30.38655,SDY180
+SDY180.SUB119267,"Memory_class_switched_B_cells || sing/WBC/CD19+SCC/CD19+/nQ3: CD27+,, IgD-,Freq. of,CD19+ || cells/ul",15.908,15.90795,SDY180
+SDY180.SUB119267,"Th1_CXCR3plus_CD4_T_cells || sing/CD45+/CD3+/CD4/TFH/1,Freq. of,TFH || cells/ul",12.4629,12.46285,SDY180
+SDY180.SUB119268,"Memory_class_switched_B_cells || sing/WBC/CD19+SCC/CD19+/nQ3: CD27+,, IgD-,Freq. of,CD19+ || cells/ul",10.3892,10.38925,SDY180
+SDY180.SUB119268,"Tfh_(CXCR5plus_CD4_T_cells) || sing/CD45+/CD3+/CD4/TFH/Q2: CCR6+,, CXCR3+,Freq. of,TFH || cells/ul",10.0285,10.02845,SDY180
+SDY180.SUB119270,"B_cells || sing/WBC/CD19+SCC/CD19+/nQ4: CD27-,, IgD-,Freq. of,CD19+ || cells/ul",6.977,6.9769499999999995,SDY180
+SDY180.SUB119270,"CD8_Tcm_(central_memory) || sing/CD45+/CD3+/CD8/CM,Freq. of,CD8 || cells/ul",1.0417,1.04175,SDY180
+SDY180.SUB119270,"Memory_class_switched_B_cells || sing/WBC/CD19+SCC/CD19+/nQ3: CD27+,, IgD-,Freq. of,CD19+ || cells/ul",10.5319,10.53195,SDY180
+SDY180.SUB119271,"CD8_Tcm_(central_memory) || sing/CD45+/CD3+/CD8/CM,Freq. of,CD8 || cells/ul",3.8395,3.8394500000000003,SDY180
+SDY180.SUB119272,"CD8_Tcm_(central_memory) || sing/CD45+/CD3+/CD8/CM,Freq. of,CD8 || cells/ul",10.747,10.74705,SDY180
+SDY180.SUB119272,"Tfh_(CXCR5plus_CD4_T_cells) || sing/CD45+/CD3+/CD4/TFH/Q2: CCR6+,, CXCR3+,Freq. of,TFH || cells/ul",14.632,14.63205,SDY180
+SDY180.SUB119274,"B_cells || sing/WBC/CD19+SCC/CD19+/nQ4: CD27-,, IgD-,Freq. of,CD19+ || cells/ul",23.0738,23.07375,SDY180
+SDY180.SUB119274,"CD8_Tcm_(central_memory) || sing/CD45+/CD3+/CD8/CM,Freq. of,CD8 || cells/ul",7.5406,7.54055,SDY180
+SDY180.SUB119274,"Tfh_(CXCR5plus_CD4_T_cells) || sing/CD45+/CD3+/CD4/TFH/Q2: CCR6+,, CXCR3+,Freq. of,TFH || cells/ul",19.293,19.29295,SDY180
+SDY180.SUB119274,"Th1_CXCR3plus_CD4_T_cells || sing/CD45+/CD3+/CD4/TFH/1,Freq. of,TFH || cells/ul",44.8068,44.80685,SDY180
+SDY180.SUB119275,"B_cells || sing/WBC/CD19+SCC/CD19+/nQ4: CD27-,, IgD-,Freq. of,CD19+ || cells/ul",15.5132,15.51325,SDY180
+SDY180.SUB119275,"CD8_Tcm_(central_memory) || sing/CD45+/CD3+/CD8/CM,Freq. of,CD8 || cells/ul",6.0929,6.09295,SDY180
+SDY180.SUB119275,"Tfh_(CXCR5plus_CD4_T_cells) || sing/CD45+/CD3+/CD4/TFH/Q2: CCR6+,, CXCR3+,Freq. of,TFH || cells/ul",30.7125,30.71245,SDY180
+SDY180.SUB119277,"Tfh_(CXCR5plus_CD4_T_cells) || sing/CD45+/CD3+/CD4/TFH/Q2: CCR6+,, CXCR3+,Freq. of,TFH || cells/ul",23.5063,23.50625,SDY180
+SDY180.SUB119277,"Th1_CXCR3plus_CD4_T_cells || sing/CD45+/CD3+/CD4/TFH/1,Freq. of,TFH || cells/ul",38.8376,38.83765,SDY180
+SDY180.SUB119278,"B_cells || sing/WBC/CD19+SCC/CD19+/nQ4: CD27-,, IgD-,Freq. of,CD19+ || cells/ul",7.7542,7.754250000000001,SDY180
+SDY180.SUB119278,"Th1_CXCR3plus_CD4_T_cells || sing/CD45+/CD3+/CD4/TFH/1,Freq. of,TFH || cells/ul",18.5018,18.50175,SDY180
+SDY180.SUB119281,"CD4_T_cells || ly/CD3+/CD4+/FoxP3+,Freq. of,CD4+ || cells/ul",11.401,11.40105,SDY180
+SDY180.SUB119281,"CD8_T_cells || ly/CD3+/CD8+/CTLA4+,Freq. of,CD8+ || cells/ul",2.0385,1.3573,SDY180
+SDY180.SUB119281,"Memory_class_switched_B_cells || WBC/CD19+SCC/CD19+/nQ3: CD27+,, IgD,Freq. of,CD19+ || cells/ul",34.5886,34.58865,SDY180
+SDY180.SUB119281,"Th1_CXCR3plus_CD4_T_cells || CD45+/CD3+/CD4/TFH/1,Freq. of,TFH || cells/ul",57.5106,14.7251,SDY180
+SDY180.SUB119285,"CD4_T_cells || ly/CD3+/CD4+/FoxP3+,Freq. of,CD4+ || cells/ul",1.1004,1.10045,SDY180
+SDY180.SUB119285,"Memory_class_switched_B_cells || WBC/CD19+SCC/CD19+/nQ3: CD27+,, IgD,Freq. of,CD19+ || cells/ul",15.3496,15.34965,SDY180
+SDY180.SUB119285,"Neutrophils || WBC/2-WBC/2-grans/Neu-CD45/Neutr/Q2: CD16+,, CD11b+/CD62L-,Freq. of,Q2: CD16+, CD11b+ || cells/ul",12.3646,12.364550000000001,SDY180
+SDY180.SUB119285,"Tfh_(CXCR5plus_CD4_T_cells) || CD45+/CD3+/CD4/TFH/Q2: CCR6+,, CXCR3+,Freq. of,TFH || cells/ul",8.7313,8.73125,SDY180
+SDY180.SUB119285,"Th1_CXCR3plus_CD4_T_cells || CD45+/CD3+/CD4/TFH/1,Freq. of,TFH || cells/ul",12.7106,12.71055,SDY180
+SDY180.SUB119286,"B_cells || WBC/CD19+SCC/CD19+/nQ4: CD27,, IgD,Freq. of,CD19+ || cells/ul",25.6958,25.69575,SDY180
+SDY180.SUB119286,"CD4_T_cells || ly/CD3+/CD4+/FoxP3+,Freq. of,CD4+ || cells/ul",2.6044,2.60445,SDY180
+SDY180.SUB119286,"Memory_class_switched_B_cells || WBC/CD19+SCC/CD19+/nQ3: CD27+,, IgD,Freq. of,CD19+ || cells/ul",29.7578,29.757849999999998,SDY180
+SDY180.SUB119286,"Tfh_(CXCR5plus_CD4_T_cells) || CD45+/CD3+/CD4/TFH/Q2: CCR6+,, CXCR3+,Freq. of,TFH || cells/ul",16.5457,16.54565,SDY180
+SDY180.SUB119286,"Th1_CXCR3plus_CD4_T_cells || CD45+/CD3+/CD4/TFH/1,Freq. of,TFH || cells/ul",17.6352,17.63525,SDY180
+SDY180.SUB119287,"Memory_class_switched_B_cells || WBC/CD19+SCC/CD19+/nQ3: CD27+,, IgD,Freq. of,CD19+ || cells/ul",7.5839,7.58395,SDY180
+SDY180.SUB119287,"Tfh_(CXCR5plus_CD4_T_cells) || CD45+/CD3+/CD4/TFH/Q2: CCR6+,, CXCR3+,Freq. of,TFH || cells/ul",14.7572,14.75715,SDY180
+SDY180.SUB119287,"Th1_CXCR3plus_CD4_T_cells || CD45+/CD3+/CD4/TFH/1,Freq. of,TFH || cells/ul",16.0298,16.02985,SDY180
+SDY180.SUB119289,"B_cells || WBC/CD19+SCC/CD19+/nQ4: CD27,, IgD,Freq. of,CD19+ || cells/ul",17.8789,17.87895,SDY180
+SDY180.SUB119289,"CD4_T_cells || ly/CD3+/CD4+/FoxP3+,Freq. of,CD4+ || cells/ul",8.586,8.58605,SDY180
+SDY180.SUB119289,"CD8_T_cells || ly/CD3+/CD8+/CD25+,Freq. of,CD8+ || cells/ul",1.4416,0.5113,SDY180
+SDY180.SUB119289,"Memory_class_switched_B_cells || WBC/CD19+SCC/CD19+/nQ3: CD27+,, IgD,Freq. of,CD19+ || cells/ul",39.5908,39.59075,SDY180
+SDY180.SUB119289,"Neutrophils || WBC/2-WBC/2-grans/Neu-CD45/Neutr/Q2: CD16+,, CD11b+/CD62L-,Freq. of,Q2: CD16+, CD11b+ || cells/ul",3.1579,3.15785,SDY180
+SDY180.SUB119290,"CD4_T_cells || ly/CD3+/CD4+/FoxP3+,Freq. of,CD4+ || cells/ul",4.1986,4.19855,SDY180
+SDY180.SUB119290,"Memory_class_switched_B_cells || WBC/CD19+SCC/CD19+/nQ3: CD27+,, IgD,Freq. of,CD19+ || cells/ul",20.1868,20.18675,SDY180
+SDY180.SUB119290,"Th1_CXCR3plus_CD4_T_cells || CD45+/CD3+/CD4/TFH/1,Freq. of,TFH || cells/ul",47.4864,47.48635,SDY180
+SDY180.SUB119292,"CD8_T_cells || ly/CD3+/CD8+/CD25+,Freq. of,CD8+ || cells/ul",0.017,0.0341,SDY180
+SDY180.SUB119292,"Neutrophils || WBC/2-WBC/2-grans/Neu-CD45/Neutr/Q2: CD16+,, CD11b+/CD62L-,Freq. of,Q2: CD16+, CD11b+ || cells/ul",2.3516,2.35155,SDY180
+SDY180.SUB119293,"Memory_class_switched_B_cells || WBC/CD19+SCC/CD19+/nQ3: CD27+,, IgD,Freq. of,CD19+ || cells/ul",30.356,30.35605,SDY180
+SDY180.SUB119293,"Neutrophils || WBC/2-WBC/2-grans/Neu-CD45/Neutr/Q2: CD16+,, CD11b+/CD62L-,Freq. of,Q2: CD16+, CD11b+ || cells/ul",11.2855,11.28545,SDY180
+SDY180.SUB119293,"Th1_CXCR3plus_CD4_T_cells || CD45+/CD3+/CD4/TFH/1,Freq. of,TFH || cells/ul",49.4356,49.43555,SDY180
+SDY180.SUB119294,"CD8_T_cells || ly/CD3+/CD8+/FoxP3+,Freq. of,CD8+ || cells/ul",0.2553,0.0968,SDY180
+SDY180.SUB119294,"Memory_class_switched_B_cells || WBC/CD19+SCC/CD19+/nQ3: CD27+,, IgD,Freq. of,CD19+ || cells/ul",16.3597,16.35975,SDY180
+SDY180.SUB119294,"Tfh_(CXCR5plus_CD4_T_cells) || CD45+/CD3+/CD4/TFH/Q2: CCR6+,, CXCR3+,Freq. of,TFH || cells/ul",18.3684,18.36845,SDY180
+SDY180.SUB119295,"CD4_T_cells || ly/CD3+/CD4+/FoxP3+,Freq. of,CD4+ || cells/ul",0.8619,0.86195,SDY180
+SDY180.SUB119295,"Neutrophils || WBC/2-WBC/2-grans/Neu-CD45/Neutr/Q2: CD16+,, CD11b+/CD62L-,Freq. of,Q2: CD16+, CD11b+ || cells/ul",3.1294,3.12945,SDY180
+SDY180.SUB119296,"B_cells || WBC/CD19+SCC/CD19+/nQ4: CD27,, IgD,Freq. of,CD19+ || cells/ul",10.4563,10.45625,SDY180
+SDY180.SUB119296,"CD8_T_cells || ly/CD3+/CD8+/CD25+,Freq. of,CD8+ || cells/ul",1.2349,1.23485,SDY180
+SDY180.SUB119296,"Tfh_(CXCR5plus_CD4_T_cells) || CD45+/CD3+/CD4/TFH/Q2: CCR6+,, CXCR3+,Freq. of,TFH || cells/ul",16.0467,16.04675,SDY180
+SDY180.SUB119296,"Th1_CXCR3plus_CD4_T_cells || CD45+/CD3+/CD4/TFH/1,Freq. of,TFH || cells/ul",28.1197,28.11975,SDY180
+SDY180.SUB119297,"B_cells || WBC/CD19+SCC/CD19+/nQ4: CD27,, IgD,Freq. of,CD19+ || cells/ul",40.5995,40.599450000000004,SDY180
+SDY180.SUB119297,"Memory_class_switched_B_cells || WBC/CD19+SCC/CD19+/nQ3: CD27+,, IgD,Freq. of,CD19+ || cells/ul",19.7011,19.70115,SDY180
+SDY180.SUB119297,"Th1_CXCR3plus_CD4_T_cells || CD45+/CD3+/CD4/TFH/1,Freq. of,TFH || cells/ul",26.2625,26.26245,SDY180
+SDY296.SUB122716,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",6.1104,6.1103499999999995,SDY296
+SDY296.SUB122716,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/DR,Freq. of,CD8 || cells/ul",2.7555,0.0305,SDY296
+SDY296.SUB122716,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.0128,0.01285,SDY296
+SDY296.SUB122716,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.1116,0.2231,SDY296
+SDY296.SUB122716,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.3867,0.7734,SDY296
+SDY296.SUB122718,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",0.2509,0.5017,SDY296
+SDY296.SUB122718,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.0393,0.0287,SDY296
+SDY296.SUB122718,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.053,0.106,SDY296
+SDY296.SUB122718,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.0606,0.1211,SDY296
+SDY296.SUB122719,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",3.1541,3.1541500000000005,SDY296
+SDY296.SUB122719,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.2266,0.22665000000000002,SDY296
+SDY296.SUB122719,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.1913,0.19124999999999998,SDY296
+SDY296.SUB122719,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.4321,0.43204999999999993,SDY296
+SDY296.SUB122720,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",2.2728,2.2727500000000003,SDY296
+SDY296.SUB122720,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.0581,0.1163,SDY296
+SDY296.SUB122720,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.0611,0.06115,SDY296
+SDY296.SUB122720,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.26,0.26005,SDY296
+SDY296.SUB122722,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/DR,Freq. of,CD8 || cells/ul",2.7766,2.77665,SDY296
+SDY296.SUB122722,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.0182,0.0365,SDY296
+SDY296.SUB122723,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",5.6747,5.67465,SDY296
+SDY296.SUB122723,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CXCR5,Freq. of,CD8 || cells/ul",2.9302,2.9301500000000003,SDY296
+SDY296.SUB122723,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.0212,0.0425,SDY296
+SDY296.SUB122723,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.2967,0.29664999999999997,SDY296
+SDY296.SUB122724,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",10.3266,10.32665,SDY296
+SDY296.SUB122724,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",2.1991,2.19915,SDY296
+SDY296.SUB122724,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CXCR5,Freq. of,CD8 || cells/ul",3.0749,3.07485,SDY296
+SDY296.SUB122724,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.2452,0.24515,SDY296
+SDY296.SUB122725,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/DR,Freq. of,CD8 || cells/ul",9.7262,6.8485,SDY296
+SDY296.SUB122725,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.0642,0.06425,SDY296
+SDY296.SUB122726,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",1.0995,1.09955,SDY296
+SDY296.SUB122726,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/DR,Freq. of,CD8 || cells/ul",1.5068,1.50675,SDY296
+SDY296.SUB122726,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD40+,Freq. of Parent || cells/ul",0.5587,0.4998,SDY296
+SDY296.SUB122727,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.0631,0.06315,SDY296
+SDY296.SUB122728,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",0.3853,0.38525,SDY296
+SDY296.SUB122728,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/DR,Freq. of,CD8 || cells/ul",1.5253,1.52525,SDY296
+SDY296.SUB122728,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.0834,0.1668,SDY296
+SDY296.SUB122728,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.0197,0.0394,SDY296
+SDY296.SUB122728,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.0776,0.07765,SDY296
+SDY296.SUB122729,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD40+,Freq. of Parent || cells/ul",0.3975,0.39754999999999996,SDY296
+SDY296.SUB122729,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.175,0.17495,SDY296
+SDY296.SUB122729,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.3247,0.32465,SDY296
+SDY296.SUB122730,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",1.8959,1.8958499999999998,SDY296
+SDY296.SUB122730,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/DR,Freq. of,CD8 || cells/ul",4.6267,4.6267499999999995,SDY296
+SDY296.SUB122730,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.0361,0.03615,SDY296
+SDY296.SUB122730,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.302,0.30205000000000004,SDY296
+SDY296.SUB122731,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",18.2035,18.20345,SDY296
+SDY296.SUB122731,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CXCR5,Freq. of,CD8 || cells/ul",7.8111,7.4491,SDY296
+SDY296.SUB122731,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.2011,0.0811,SDY296
+SDY296.SUB122731,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.5255,0.52555,SDY296
+SDY296.SUB122732,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",46.1311,46.13115,SDY296
+SDY296.SUB122732,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",5.0821,5.08215,SDY296
+SDY296.SUB122732,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CCR6,Freq. of,CD8 || cells/ul",10.376,10.37605,SDY296
+SDY296.SUB122732,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.0164,0.01635,SDY296
+SDY296.SUB122733,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.0211,0.0423,SDY296
+SDY296.SUB122733,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.0572,0.1144,SDY296
+SDY296.SUB122734,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",3.9146,3.91465,SDY296
+SDY296.SUB122735,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",43.8127,43.812650000000005,SDY296
+SDY296.SUB122735,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD40+,Freq. of Parent || cells/ul",0.2355,0.4221,SDY296
+SDY296.SUB122737,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CCR6,Freq. of,CD8 || cells/ul",10.6941,11.2504,SDY296
+SDY296.SUB122737,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.0996,0.1992,SDY296
+SDY296.SUB122737,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.9584,0.95835,SDY296
+SDY296.SUB122738,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",14.3038,14.30375,SDY296
+SDY296.SUB122738,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",2.4309,2.43085,SDY296
+SDY296.SUB122738,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CXCR5,Freq. of,CD8 || cells/ul",4.8834,1.5964,SDY296
+SDY296.SUB122738,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.1284,0.12845,SDY296
+SDY296.SUB122738,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.1206,0.12055,SDY296
+SDY296.SUB122738,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.2547,0.25475,SDY296
+SDY296.SUB122739,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",13.2116,13.21165,SDY296
+SDY296.SUB122739,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",1.732,1.73195,SDY296
+SDY296.SUB122739,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CXCR5,Freq. of,CD8 || cells/ul",5.3029,4.9609,SDY296
+SDY296.SUB122739,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD40+,Freq. of Parent || cells/ul",0.2077,0.20775,SDY296
+SDY296.SUB122740,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",10.1179,10.11785,SDY296
+SDY296.SUB122740,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CCR6,Freq. of,CD8 || cells/ul",4.2009,2.9585,SDY296
+SDY296.SUB122740,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD40+,Freq. of Parent || cells/ul",0.1405,0.036,SDY296
+SDY296.SUB122740,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.2141,0.21405,SDY296
+SDY296.SUB122741,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",12.9218,12.92185,SDY296
+SDY296.SUB122741,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/DR,Freq. of,CD8 || cells/ul",1.8192,1.81915,SDY296
+SDY296.SUB122741,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.0895,0.0916,SDY296
+SDY296.SUB122742,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",29.6232,29.623150000000003,SDY296
+SDY296.SUB122742,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CCR6,Freq. of,CD8 || cells/ul",4.4908,2.7623,SDY296
+SDY296.SUB122742,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.01,0.0201,SDY296
+SDY296.SUB122742,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.4585,0.45845,SDY296
+SDY296.SUB122743,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.0153,0.01525,SDY296
+SDY296.SUB122743,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.0723,0.07235,SDY296
+SDY296.SUB122743,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.269,0.26895,SDY296
+SDY296.SUB122744,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/DR,Freq. of,CD8 || cells/ul",1.1034,1.10335,SDY296
+SDY296.SUB122745,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",17.6356,17.63565,SDY296
+SDY296.SUB122745,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.1626,0.16255,SDY296
+SDY296.SUB122747,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CCR6,Freq. of,CD8 || cells/ul",8.3304,8.6233,SDY296
+SDY296.SUB122748,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.0507,0.1015,SDY296
+SDY296.SUB122749,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",18.1154,18.11545,SDY296
+SDY296.SUB122749,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CXCR5,Freq. of,CD8 || cells/ul",12.995,3.6765,SDY296
+SDY296.SUB122749,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.3214,0.32135,SDY296
+SDY296.SUB122750,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.0785,0.07844999999999999,SDY296
+SDY296.SUB122750,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.0323,0.03225,SDY296
+SDY296.SUB122750,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.1454,0.14545,SDY296
+SDY296.SUB122751,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",28.3667,28.36675,SDY296
+SDY296.SUB122751,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CXCR5,Freq. of,CD8 || cells/ul",11.135,6.5525,SDY296
+SDY296.SUB122751,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD40+,Freq. of Parent || cells/ul",0.1603,0.1122,SDY296
+SDY296.SUB122751,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.1462,0.14625,SDY296
+SDY296.SUB122751,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.6041,0.60405,SDY296
+SDY296.SUB122752,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",10.3709,10.37095,SDY296
+SDY296.SUB122752,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD40+,Freq. of Parent || cells/ul",0.1175,0.0942,SDY296
+SDY296.SUB122752,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.3338,0.33375,SDY296
+SDY296.SUB122753,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",9.858,9.858049999999999,SDY296
+SDY296.SUB122753,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/DR,Freq. of,CD8 || cells/ul",5.9391,5.4079,SDY296
+SDY296.SUB122753,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.0442,0.04425,SDY296
+SDY296.SUB122755,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",4.6038,4.6038499999999996,SDY296
+SDY296.SUB122755,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CCR6,Freq. of,CD8 || cells/ul",10.6582,11.3497,SDY296
+SDY296.SUB122755,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.1707,0.17075,SDY296
+SDY296.SUB122756,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",13.8785,13.87845,SDY296
+SDY296.SUB122756,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",2.6629,2.66295,SDY296
+SDY296.SUB122756,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CXCR5,Freq. of,CD8 || cells/ul",3.5757,3.57575,SDY296
+SDY296.SUB122756,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.0757,0.07575,SDY296
+SDY301.SUB133802,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",2.4306,2.43055,SDY301
+SDY301.SUB133802,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CXCR5,Freq. of,CD8 || cells/ul",5.593,6.9737,SDY301
+SDY301.SUB133802,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD2,Freq. of Parent || cells/ul",0.3884,0.3161,SDY301
+SDY301.SUB133802,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.1107,0.11065,SDY301
+SDY301.SUB133803,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",2.3839,2.38385,SDY301
+SDY301.SUB133803,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD2,Freq. of Parent || cells/ul",0.411,0.41104999999999997,SDY301
+SDY301.SUB133803,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.1019,0.10195,SDY301
+SDY301.SUB133804,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",17.3087,17.30875,SDY301
+SDY301.SUB133804,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",4.0772,4.07715,SDY301
+SDY301.SUB133804,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CXCR5,Freq. of,CD8 || cells/ul",2.2088,2.20875,SDY301
+SDY301.SUB133805,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.5373,0.7189,SDY301
+SDY301.SUB133805,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.6618,0.66185,SDY301
+SDY301.SUB133806,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",30.6763,30.67635,SDY301
+SDY301.SUB133806,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",6.742,6.74195,SDY301
+SDY301.SUB133806,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CXCR5,Freq. of,CD8 || cells/ul",11.2613,11.26135,SDY301
+SDY301.SUB133806,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD2,Freq. of Parent || cells/ul",0.5812,0.3417,SDY301
+SDY301.SUB133806,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.3618,0.36175,SDY301
+SDY301.SUB133807,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",7.8621,7.86205,SDY301
+SDY301.SUB133807,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CXCR5,Freq. of,CD8 || cells/ul",3.6972,2.3715,SDY301
+SDY301.SUB133807,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.5012,0.50115,SDY301
+SDY301.SUB133808,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.5602,0.5601499999999999,SDY301
+SDY301.SUB133808,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.2084,0.20845000000000002,SDY301
+SDY301.SUB133809,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/DR,Freq. of Parent || cells/ul",11.9396,11.93965,SDY301
+SDY301.SUB133809,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CXCR5,Freq. of,CD8 || cells/ul",3.417,3.4170499999999997,SDY301
+SDY301.SUB133809,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.1426,0.14255,SDY301
+SDY301.SUB133810,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.5398,0.53985,SDY301
+SDY301.SUB133810,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.0896,0.08965000000000001,SDY301
+SDY301.SUB133811,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.3935,0.39344999999999997,SDY301
+SDY301.SUB133811,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.2839,0.28395,SDY301
+SDY301.SUB133812,"CD8_T_cells || Singlets/WBC/Lymph/CD3/CD8/CXCR5,Freq. of,CD8 || cells/ul",9.3787,13.1615,SDY301
+SDY301.SUB133812,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.8273,0.82725,SDY301
+SDY301.SUB133813,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD2,Freq. of Parent || cells/ul",0.3298,0.32985,SDY301
+SDY301.SUB133813,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.0897,0.08965000000000001,SDY301
+SDY301.SUB133813,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.3394,0.33945000000000003,SDY301
+SDY301.SUB133814,"CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TH/1-17/DR,Freq. of Parent || cells/ul",7.9567,7.95665,SDY301
+SDY301.SUB133814,"Conventional_DCs || Singlets/WBC/Lymph/Lin1-DR+/mDC/CD86+,Freq. of Parent || cells/ul",0.5233,0.5262,SDY301
+SDY301.SUB133814,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.5309,0.53095,SDY301
+SDY301.SUB133815,"Tfh_(CXCR5plus_CD4_T_cells) || Singlets/WBC/Lymph/CD3/CD4/TFH/1-17/DR,Freq. of Parent || cells/ul",0.1248,0.12485,SDY301
+SDY301.SUB133815,"Th1_CXCR3plus_CD4_T_cells || Singlets/WBC/Lymph/CD3/CD4/TFH/1/DR,Freq. of Parent || cells/ul",0.1422,0.14215,SDY301
+SDY404.SUB120417,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",36.546,0.0921,SDY404
+SDY404.SUB120417,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.3208,0.0012,SDY404
+SDY404.SUB120417,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.3276,0.0073,SDY404
+SDY404.SUB120417,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",216.0498,0.5976,SDY404
+SDY404.SUB120417,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",87.7149,0.3238,SDY404
+SDY404.SUB120417,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",38.0691,0.1405,SDY404
+SDY404.SUB120417,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",61.0788,0.169,SDY404
+SDY404.SUB120417,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",6.6124,0.1464,SDY404
+SDY404.SUB120417,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",20.2175,0.4477,SDY404
+SDY404.SUB120417,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",1.9534,0.0528,SDY404
+SDY404.SUB120417,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",19.5979,0.5297,SDY404
+SDY404.SUB120417,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",3.6572,0.0988,SDY404
+SDY404.SUB120417,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",361.2428,0.4856,SDY404
+SDY404.SUB120417,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",36.4332,0.3547,SDY404
+SDY404.SUB120418,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",24.5116,0.0233,SDY404
+SDY404.SUB120418,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",2.6814,0.0188,SDY404
+SDY404.SUB120418,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",2.3583,0.0066,SDY404
+SDY404.SUB120418,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",134.6756,0.2411,SDY404
+SDY404.SUB120418,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",24.3147,0.1708,SDY404
+SDY404.SUB120418,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",54.2194,0.3808,SDY404
+SDY404.SUB120418,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",331.7133,0.5939,SDY404
+SDY404.SUB120418,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",7.4376,0.0207,SDY404
+SDY404.SUB120418,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",249.4339,0.6938,SDY404
+SDY404.SUB120418,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",2.1898,0.0876,SDY404
+SDY404.SUB120418,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",4.3339,0.1734,SDY404
+SDY404.SUB120418,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",8.0292,0.3212,SDY404
+SDY404.SUB120418,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",558.1223,0.2446,SDY404
+SDY404.SUB120418,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",22.9167,0.6065,SDY404
+SDY404.SUB120419,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",51.5521,0.1042,SDY404
+SDY404.SUB120419,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.2578,0.0009,SDY404
+SDY404.SUB120419,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.5911,0.0031,SDY404
+SDY404.SUB120419,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",235.0957,0.4251,SDY404
+SDY404.SUB120419,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",91.8848,0.3175,SDY404
+SDY404.SUB120419,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",59.7663,0.2065,SDY404
+SDY404.SUB120419,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",215.5881,0.3899,SDY404
+SDY404.SUB120419,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",30.5992,0.1598,SDY404
+SDY404.SUB120419,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",73.1415,0.382,SDY404
+SDY404.SUB120419,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",3.8864,0.0747,SDY404
+SDY404.SUB120419,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",6.94,0.1335,SDY404
+SDY404.SUB120419,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",28.9259,0.5563,SDY404
+SDY404.SUB120419,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",552.7787,0.5573,SDY404
+SDY404.SUB120419,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",52.9501,0.5073,SDY404
+SDY404.SUB120420,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",131.6703,0.3405,SDY404
+SDY404.SUB120420,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.6997,0.003,SDY404
+SDY404.SUB120420,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",1.4605,0.005,SDY404
+SDY404.SUB120420,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",240.89,0.3873,SDY404
+SDY404.SUB120420,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",62.7662,0.2713,SDY404
+SDY404.SUB120420,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",53.4646,0.2311,SDY404
+SDY404.SUB120420,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",266.6448,0.4287,SDY404
+SDY404.SUB120420,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",19.8604,0.0684,SDY404
+SDY404.SUB120420,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",135.9062,0.4684,SDY404
+SDY404.SUB120420,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",10.1467,0.0769,SDY404
+SDY404.SUB120420,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",22.7596,0.1724,SDY404
+SDY404.SUB120420,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",67.1544,0.5087,SDY404
+SDY404.SUB120420,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",621.7987,0.5975,SDY404
+SDY404.SUB120420,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",43.6907,0.5569,SDY404
+SDY404.SUB120421,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",73.5926,0.1852,SDY404
+SDY404.SUB120421,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.6224,0.0022,SDY404
+SDY404.SUB120421,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.5707,0.0086,SDY404
+SDY404.SUB120421,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",262.1266,0.6808,SDY404
+SDY404.SUB120421,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",121.3871,0.4262,SDY404
+SDY404.SUB120421,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",42.5838,0.1495,SDY404
+SDY404.SUB120421,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",66.2671,0.1721,SDY404
+SDY404.SUB120421,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",11.0773,0.1661,SDY404
+SDY404.SUB120421,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",15.1032,0.2265,SDY404
+SDY404.SUB120421,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",3.6096,0.0488,SDY404
+SDY404.SUB120421,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",14.4851,0.1957,SDY404
+SDY404.SUB120421,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",39.8354,0.5383,SDY404
+SDY404.SUB120421,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",384.7267,0.4534,SDY404
+SDY404.SUB120421,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",30.0663,0.314,SDY404
+SDY404.SUB120422,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",76.1196,0.2392,SDY404
+SDY404.SUB120422,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.367,0.0006,SDY404
+SDY404.SUB120422,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.5836,0.0024,SDY404
+SDY404.SUB120422,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",558.4035,0.6136,SDY404
+SDY404.SUB120422,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",116.2146,0.2013,SDY404
+SDY404.SUB120422,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",64.5949,0.1119,SDY404
+SDY404.SUB120422,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",227.6653,0.2502,SDY404
+SDY404.SUB120422,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",15.5628,0.064,SDY404
+SDY404.SUB120422,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",45.2185,0.186,SDY404
+SDY404.SUB120422,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",6.4552,0.0844,SDY404
+SDY404.SUB120422,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",41.4893,0.5423,SDY404
+SDY404.SUB120422,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",12.6405,0.1652,SDY404
+SDY404.SUB120422,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",909.8458,0.6916,SDY404
+SDY404.SUB120422,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",49.0441,0.3946,SDY404
+SDY404.SUB120423,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",81.1518,0.3037,SDY404
+SDY404.SUB120423,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",2.0159,0.0054,SDY404
+SDY404.SUB120423,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",2.0694,0.005,SDY404
+SDY404.SUB120423,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",336.6983,0.3922,SDY404
+SDY404.SUB120423,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",69.599,0.1859,SDY404
+SDY404.SUB120423,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",72.614,0.194,SDY404
+SDY404.SUB120423,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",417.1406,0.4859,SDY404
+SDY404.SUB120423,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",18.6025,0.045,SDY404
+SDY404.SUB120423,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",115.333,0.2791,SDY404
+SDY404.SUB120423,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",3.4959,0.0429,SDY404
+SDY404.SUB120423,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",14.955,0.1835,SDY404
+SDY404.SUB120423,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",41.588,0.5103,SDY404
+SDY404.SUB120423,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",858.3627,0.7254,SDY404
+SDY404.SUB120423,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",45.1897,0.4796,SDY404
+SDY404.SUB120424,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",60.6773,0.3545,SDY404
+SDY404.SUB120424,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.6127,0.0014,SDY404
+SDY404.SUB120424,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.6314,0.0049,SDY404
+SDY404.SUB120424,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",399.0439,0.6775,SDY404
+SDY404.SUB120424,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",84.0481,0.1962,SDY404
+SDY404.SUB120424,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",32.9657,0.077,SDY404
+SDY404.SUB120424,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",127.1946,0.216,SDY404
+SDY404.SUB120424,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",23.1753,0.181,SDY404
+SDY404.SUB120424,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",60.558,0.473,SDY404
+SDY404.SUB120424,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",4.6055,0.0755,SDY404
+SDY404.SUB120424,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",6.363,0.1043,SDY404
+SDY404.SUB120424,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",40.1599,0.6584,SDY404
+SDY404.SUB120424,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",588.8051,0.6102,SDY404
+SDY404.SUB120424,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",28.2506,0.4079,SDY404
+SDY404.SUB120425,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",118.6998,0.3995,SDY404
+SDY404.SUB120425,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.7661,0.0017,SDY404
+SDY404.SUB120425,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",11.6909,0.0152,SDY404
+SDY404.SUB120425,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",546.2033,0.3709,SDY404
+SDY404.SUB120425,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",96.2259,0.2187,SDY404
+SDY404.SUB120425,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",34.7534,0.079,SDY404
+SDY404.SUB120425,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",625.9876,0.4251,SDY404
+SDY404.SUB120425,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",57.9503,0.0756,SDY404
+SDY404.SUB120425,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",252.8299,0.3297,SDY404
+SDY404.SUB120425,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",4.6816,0.0393,SDY404
+SDY404.SUB120425,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",6.1055,0.0513,SDY404
+SDY404.SUB120425,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",81.2619,0.6829,SDY404
+SDY404.SUB120425,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",1472.3783,0.7566,SDY404
+SDY404.SUB120425,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",23.5164,0.3329,SDY404
+SDY404.SUB120426,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",108.6198,0.2396,SDY404
+SDY404.SUB120426,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",3.4048,0.0074,SDY404
+SDY404.SUB120426,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.6765,0.005,SDY404
+SDY404.SUB120426,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",336.3606,0.5058,SDY404
+SDY404.SUB120426,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",93.2064,0.2019,SDY404
+SDY404.SUB120426,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",72.1837,0.1563,SDY404
+SDY404.SUB120426,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",148.727,0.2236,SDY404
+SDY404.SUB120426,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",27.2386,0.2028,SDY404
+SDY404.SUB120426,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",31.9202,0.2377,SDY404
+SDY404.SUB120426,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",4.6362,0.0425,SDY404
+SDY404.SUB120426,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",19.1793,0.176,SDY404
+SDY404.SUB120426,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",43.3039,0.3973,SDY404
+SDY404.SUB120426,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",664.7807,0.5613,SDY404
+SDY404.SUB120426,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",47.691,0.3755,SDY404
+SDY404.SUB120427,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",27.5563,0.1126,SDY404
+SDY404.SUB120427,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.4017,0.0014,SDY404
+SDY404.SUB120427,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",2.2309,0.0088,SDY404
+SDY404.SUB120427,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",244.4002,0.4276,SDY404
+SDY404.SUB120427,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",79.6708,0.2805,SDY404
+SDY404.SUB120427,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",116.3408,0.4096,SDY404
+SDY404.SUB120427,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",257.9805,0.4514,SDY404
+SDY404.SUB120427,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",25.1772,0.0998,SDY404
+SDY404.SUB120427,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",74.1601,0.2941,SDY404
+SDY404.SUB120427,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",2.3014,0.0822,SDY404
+SDY404.SUB120427,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",11.6839,0.4173,SDY404
+SDY404.SUB120427,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",9.4317,0.3368,SDY404
+SDY404.SUB120427,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",571.3004,0.6008,SDY404
+SDY404.SUB120427,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",39.46,0.4059,SDY404
+SDY404.SUB120428,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",180.8353,0.6707,SDY404
+SDY404.SUB120428,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",1.3746,0.0021,SDY404
+SDY404.SUB120428,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",2.3344,0.0069,SDY404
+SDY404.SUB120428,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",624.4786,0.5839,SDY404
+SDY404.SUB120428,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",230.2596,0.3522,SDY404
+SDY404.SUB120428,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",300.1716,0.4592,SDY404
+SDY404.SUB120428,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",370.0263,0.346,SDY404
+SDY404.SUB120428,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",86.2757,0.2564,SDY404
+SDY404.SUB120428,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",77.6749,0.2308,SDY404
+SDY404.SUB120428,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",9.6847,0.0535,SDY404
+SDY404.SUB120428,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",41.28,0.2281,SDY404
+SDY404.SUB120428,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",107.6714,0.5949,SDY404
+SDY404.SUB120428,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",1069.2688,0.5376,SDY404
+SDY404.SUB120428,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",181.394,0.5641,SDY404
+SDY404.SUB120429,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",71.6095,0.2189,SDY404
+SDY404.SUB120429,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",1.8303,0.006,SDY404
+SDY404.SUB120429,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",1.5557,0.0085,SDY404
+SDY404.SUB120429,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",281.9378,0.5026,SDY404
+SDY404.SUB120429,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",128.7201,0.4202,SDY404
+SDY404.SUB120429,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",33.9753,0.1109,SDY404
+SDY404.SUB120429,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",199.3795,0.3554,SDY404
+SDY404.SUB120429,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",30.4485,0.1658,SDY404
+SDY404.SUB120429,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",45.8434,0.2497,SDY404
+SDY404.SUB120429,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",5.4173,0.0752,SDY404
+SDY404.SUB120429,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",18.5665,0.2579,SDY404
+SDY404.SUB120429,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",29.9289,0.4157,SDY404
+SDY404.SUB120429,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",560.7889,0.5777,SDY404
+SDY404.SUB120429,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",42.1771,0.3853,SDY404
+SDY404.SUB120430,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",72.6069,0.2138,SDY404
+SDY404.SUB120430,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",1.4762,0.0019,SDY404
+SDY404.SUB120430,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",8.9976,0.0257,SDY404
+SDY404.SUB120430,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",823.0137,0.6407,SDY404
+SDY404.SUB120430,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",170.6705,0.2151,SDY404
+SDY404.SUB120430,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",259.3904,0.3268,SDY404
+SDY404.SUB120430,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",354.9273,0.2763,SDY404
+SDY404.SUB120430,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",33.7941,0.0966,SDY404
+SDY404.SUB120430,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",68.4003,0.1956,SDY404
+SDY404.SUB120430,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",4.5358,0.0621,SDY404
+SDY404.SUB120430,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",25.9479,0.3555,SDY404
+SDY404.SUB120430,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",30.0558,0.4117,SDY404
+SDY404.SUB120430,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",1284.3303,0.6605,SDY404
+SDY404.SUB120430,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",158.6032,0.5943,SDY404
+SDY404.SUB120432,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",101.6921,0.3841,SDY404
+SDY404.SUB120432,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.5523,0.0028,SDY404
+SDY404.SUB120432,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.3291,0.0013,SDY404
+SDY404.SUB120432,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",226.0481,0.4651,SDY404
+SDY404.SUB120432,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",54.8803,0.2826,SDY404
+SDY404.SUB120432,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",27.4879,0.1416,SDY404
+SDY404.SUB120432,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",239.4136,0.4926,SDY404
+SDY404.SUB120432,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",19.1818,0.077,SDY404
+SDY404.SUB120432,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",31.8246,0.1277,SDY404
+SDY404.SUB120432,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",7.0895,0.0695,SDY404
+SDY404.SUB120432,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",12.753,0.125,SDY404
+SDY404.SUB120432,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",66.8844,0.6557,SDY404
+SDY404.SUB120432,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",485.7199,0.4397,SDY404
+SDY404.SUB120432,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",18.6367,0.4542,SDY404
+SDY404.SUB120433,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",92.1238,0.2475,SDY404
+SDY404.SUB120433,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.6592,0.0015,SDY404
+SDY404.SUB120433,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",1.8113,0.0073,SDY404
+SDY404.SUB120433,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",402.4752,0.5271,SDY404
+SDY404.SUB120433,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",123.5222,0.2894,SDY404
+SDY404.SUB120433,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",87.7458,0.2056,SDY404
+SDY404.SUB120433,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",259.2284,0.3395,SDY404
+SDY404.SUB120433,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",24.8547,0.0998,SDY404
+SDY404.SUB120433,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",51.0891,0.2051,SDY404
+SDY404.SUB120433,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",3.4888,0.0377,SDY404
+SDY404.SUB120433,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",14.7009,0.1589,SDY404
+SDY404.SUB120433,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",59.755,0.646,SDY404
+SDY404.SUB120433,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",763.2606,0.5212,SDY404
+SDY404.SUB120433,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",54.205,0.4179,SDY404
+SDY404.SUB120435,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",21.5534,0.1068,SDY404
+SDY404.SUB120435,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.143,0.0003,SDY404
+SDY404.SUB120435,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.1544,0.0011,SDY404
+SDY404.SUB120435,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",417.4983,0.6643,SDY404
+SDY404.SUB120435,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",95.1989,0.2137,SDY404
+SDY404.SUB120435,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",130.6982,0.2934,SDY404
+SDY404.SUB120435,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",164.7327,0.2621,SDY404
+SDY404.SUB120435,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",14.9412,0.1044,SDY404
+SDY404.SUB120435,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",29.5628,0.2066,SDY404
+SDY404.SUB120435,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",1.0517,0.0478,SDY404
+SDY404.SUB120435,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",5.5,0.25,SDY404
+SDY404.SUB120435,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",9.6035,0.4365,SDY404
+SDY404.SUB120435,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",628.3453,0.6906,SDY404
+SDY404.SUB120435,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",66.1166,0.4702,SDY404
+SDY404.SUB120436,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",710.7771,0.5542,SDY404
+SDY404.SUB120436,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.4593,0.0004,SDY404
+SDY404.SUB120436,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.0811,0.0002,SDY404
+SDY404.SUB120436,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",1084.1427,0.6621,SDY404
+SDY404.SUB120436,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",242.0587,0.2245,SDY404
+SDY404.SUB120436,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",380.9181,0.3533,SDY404
+SDY404.SUB120436,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",465.2854,0.2841,SDY404
+SDY404.SUB120436,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",24.8698,0.0541,SDY404
+SDY404.SUB120436,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",57.444,0.125,SDY404
+SDY404.SUB120436,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",59.008,0.083,SDY404
+SDY404.SUB120436,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",517.599,0.728,SDY404
+SDY404.SUB120436,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",26.6468,0.0375,SDY404
+SDY404.SUB120436,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",1637.2443,0.4886,SDY404
+SDY404.SUB120436,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",160.1947,0.4284,SDY404
+SDY404.SUB120437,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",135.1453,0.2905,SDY404
+SDY404.SUB120437,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",1.3887,0.0035,SDY404
+SDY404.SUB120437,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.3157,0.0038,SDY404
+SDY404.SUB120437,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",572.7962,0.6751,SDY404
+SDY404.SUB120437,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",99.1544,0.2468,SDY404
+SDY404.SUB120437,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",103.9184,0.2587,SDY404
+SDY404.SUB120437,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",100.3847,0.1183,SDY404
+SDY404.SUB120437,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",16.1022,0.1929,SDY404
+SDY404.SUB120437,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",19.1474,0.2294,SDY404
+SDY404.SUB120437,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",7.8259,0.0578,SDY404
+SDY404.SUB120437,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",29.2841,0.2161,SDY404
+SDY404.SUB120437,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",56.0794,0.4139,SDY404
+SDY404.SUB120437,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",848.2738,0.5477,SDY404
+SDY404.SUB120437,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",96.0457,0.6195,SDY404
+SDY404.SUB120440,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",114.1519,0.3039,SDY404
+SDY404.SUB120440,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",1.0952,0.0022,SDY404
+SDY404.SUB120440,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.0889,0.001,SDY404
+SDY404.SUB120440,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",399.1255,0.6614,SDY404
+SDY404.SUB120440,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",90.1121,0.1773,SDY404
+SDY404.SUB120440,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",180.1137,0.3543,SDY404
+SDY404.SUB120440,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",112.9187,0.1871,SDY404
+SDY404.SUB120440,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",4.5903,0.0523,SDY404
+SDY404.SUB120440,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",42.9468,0.4896,SDY404
+SDY404.SUB120440,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",7.5727,0.0661,SDY404
+SDY404.SUB120440,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",30.3119,0.2647,SDY404
+SDY404.SUB120440,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",27.9576,0.2442,SDY404
+SDY404.SUB120440,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",603.2488,0.4977,SDY404
+SDY404.SUB120440,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",75.4682,0.4333,SDY404
+SDY404.SUB120441,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",47.0596,0.1193,SDY404
+SDY404.SUB120441,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",2.1162,0.0051,SDY404
+SDY404.SUB120441,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.3539,0.0032,SDY404
+SDY404.SUB120441,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",374.4862,0.6784,SDY404
+SDY404.SUB120441,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",107.792,0.2579,SDY404
+SDY404.SUB120441,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",73.2106,0.1752,SDY404
+SDY404.SUB120441,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",134.2001,0.2431,SDY404
+SDY404.SUB120441,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",26.0337,0.2322,SDY404
+SDY404.SUB120441,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",28.7466,0.2564,SDY404
+SDY404.SUB120441,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",2.0403,0.043,SDY404
+SDY404.SUB120441,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",5.3523,0.1127,SDY404
+SDY404.SUB120441,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",27.2088,0.5728,SDY404
+SDY404.SUB120441,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",551.7579,0.5158,SDY404
+SDY404.SUB120441,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",38.6327,0.3109,SDY404
+SDY404.SUB120442,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",92.6359,0.2718,SDY404
+SDY404.SUB120442,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",3.2148,0.0104,SDY404
+SDY404.SUB120442,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",2.0885,0.0068,SDY404
+SDY404.SUB120442,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",279.3475,0.4311,SDY404
+SDY404.SUB120442,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",78.7509,0.2538,SDY404
+SDY404.SUB120442,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",61.9493,0.1996,SDY404
+SDY404.SUB120442,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",287.7689,0.4441,SDY404
+SDY404.SUB120442,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",6.7816,0.022,SDY404
+SDY404.SUB120442,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",67.3235,0.218,SDY404
+SDY404.SUB120442,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",5.1957,0.0559,SDY404
+SDY404.SUB120442,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",18.6237,0.2003,SDY404
+SDY404.SUB120442,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",51.8382,0.5574,SDY404
+SDY404.SUB120442,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",647.7764,0.5529,SDY404
+SDY404.SUB120442,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",47.9101,0.4977,SDY404
+SDY404.SUB120445,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",64.6246,0.2493,SDY404
+SDY404.SUB120445,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.1987,0.001,SDY404
+SDY404.SUB120445,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.3273,0.0018,SDY404
+SDY404.SUB120445,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",194.5605,0.38,SDY404
+SDY404.SUB120445,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",39.7462,0.1903,SDY404
+SDY404.SUB120445,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",70.4,0.337,SDY404
+SDY404.SUB120445,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",192.5889,0.3762,SDY404
+SDY404.SUB120445,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",11.0946,0.0612,SDY404
+SDY404.SUB120445,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",67.2695,0.371,SDY404
+SDY404.SUB120445,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",5.184,0.0798,SDY404
+SDY404.SUB120445,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",12.3992,0.1908,SDY404
+SDY404.SUB120445,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",35.2751,0.5427,SDY404
+SDY404.SUB120445,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",511.7691,0.5381,SDY404
+SDY404.SUB120445,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",25.4598,0.3107,SDY404
+SDY404.SUB120446,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",125.1615,0.323,SDY404
+SDY404.SUB120446,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.7644,0.0026,SDY404
+SDY404.SUB120446,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.9301,0.004,SDY404
+SDY404.SUB120446,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",271.8277,0.4898,SDY404
+SDY404.SUB120446,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",65.9477,0.2264,SDY404
+SDY404.SUB120446,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",47.4981,0.1631,SDY404
+SDY404.SUB120446,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",208.3974,0.3755,SDY404
+SDY404.SUB120446,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",32.4309,0.1409,SDY404
+SDY404.SUB120446,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",41.3396,0.1796,SDY404
+SDY404.SUB120446,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",19.5751,0.156,SDY404
+SDY404.SUB120446,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",36.718,0.2926,SDY404
+SDY404.SUB120446,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",43.8834,0.3497,SDY404
+SDY404.SUB120446,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",554.8111,0.6222,SDY404
+SDY404.SUB120446,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",25.187,0.3884,SDY404
+SDY404.SUB120449,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",97.1565,0.3131,SDY404
+SDY404.SUB120449,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",3.2729,0.014,SDY404
+SDY404.SUB120449,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",1.2935,0.0066,SDY404
+SDY404.SUB120449,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",230.3355,0.2854,SDY404
+SDY404.SUB120449,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",39.436,0.1681,SDY404
+SDY404.SUB120449,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",64.9319,0.2768,SDY404
+SDY404.SUB120449,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",216.539,0.2683,SDY404
+SDY404.SUB120449,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",9.2163,0.0469,SDY404
+SDY404.SUB120449,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",45.2731,0.2302,SDY404
+SDY404.SUB120449,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",5.8587,0.0601,SDY404
+SDY404.SUB120449,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",16.0852,0.165,SDY404
+SDY404.SUB120449,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",55.0659,0.5648,SDY404
+SDY404.SUB120449,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",806.8188,0.6375,SDY404
+SDY404.SUB120449,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",45.2208,0.5578,SDY404
+SDY404.SUB120450,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",48.1269,0.2538,SDY404
+SDY404.SUB120450,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",1.1358,0.003,SDY404
+SDY404.SUB120450,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",1.0547,0.0088,SDY404
+SDY404.SUB120450,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",353.4615,0.5747,SDY404
+SDY404.SUB120450,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",82.7147,0.2165,SDY404
+SDY404.SUB120450,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",61.8224,0.1618,SDY404
+SDY404.SUB120450,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",155.4399,0.2527,SDY404
+SDY404.SUB120450,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",12.4452,0.1044,SDY404
+SDY404.SUB120450,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",38.2498,0.3208,SDY404
+SDY404.SUB120450,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",2.1397,0.0441,SDY404
+SDY404.SUB120450,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",8.7728,0.1809,SDY404
+SDY404.SUB120450,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",24.7707,0.5107,SDY404
+SDY404.SUB120450,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",614.7638,0.5276,SDY404
+SDY404.SUB120450,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",32.998,0.4173,SDY404
+SDY404.SUB120451,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",122.1409,0.2818,SDY404
+SDY404.SUB120451,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",1.1661,0.0036,SDY404
+SDY404.SUB120451,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.4789,0.0034,SDY404
+SDY404.SUB120451,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",340.2225,0.5728,SDY404
+SDY404.SUB120451,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",99.9963,0.3075,SDY404
+SDY404.SUB120451,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",106.2088,0.3267,SDY404
+SDY404.SUB120451,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",195.3328,0.3288,SDY404
+SDY404.SUB120451,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",10.9376,0.0782,SDY404
+SDY404.SUB120451,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",64.8016,0.4631,SDY404
+SDY404.SUB120451,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",8.0869,0.066,SDY404
+SDY404.SUB120451,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",22.1183,0.1806,SDY404
+SDY404.SUB120451,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",66.9724,0.5467,SDY404
+SDY404.SUB120451,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",593.7698,0.5395,SDY404
+SDY404.SUB120451,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",60.2359,0.4958,SDY404
+SDY404.SUB120452,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",120.691,0.3819,SDY404
+SDY404.SUB120452,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.8397,0.0031,SDY404
+SDY404.SUB120452,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.9109,0.0059,SDY404
+SDY404.SUB120452,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",283.1582,0.5111,SDY404
+SDY404.SUB120452,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",77.402,0.2901,SDY404
+SDY404.SUB120452,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",80.5209,0.3018,SDY404
+SDY404.SUB120452,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",200.9045,0.3626,SDY404
+SDY404.SUB120452,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",14.1439,0.0909,SDY404
+SDY404.SUB120452,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",30.8603,0.1983,SDY404
+SDY404.SUB120452,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",11.8256,0.0977,SDY404
+SDY404.SUB120452,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",22.0191,0.182,SDY404
+SDY404.SUB120452,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",59.1283,0.4887,SDY404
+SDY404.SUB120452,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",553.8183,0.6367,SDY404
+SDY404.SUB120452,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",33.1887,0.3771,SDY404
+SDY404.SUB120457,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",46.5838,0.1676,SDY404
+SDY404.SUB120457,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",1.4454,0.0067,SDY404
+SDY404.SUB120457,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.3784,0.003,SDY404
+SDY404.SUB120457,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",222.7913,0.4656,SDY404
+SDY404.SUB120457,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",43.9043,0.2023,SDY404
+SDY404.SUB120457,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",68.115,0.3139,SDY404
+SDY404.SUB120457,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",149.418,0.3123,SDY404
+SDY404.SUB120457,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",12.9981,0.1043,SDY404
+SDY404.SUB120457,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",41.7748,0.3351,SDY404
+SDY404.SUB120457,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",3.3549,0.0714,SDY404
+SDY404.SUB120457,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",16.0337,0.3411,SDY404
+SDY404.SUB120457,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",14.2945,0.3041,SDY404
+SDY404.SUB120457,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",478.2222,0.4444,SDY404
+SDY404.SUB120457,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",39.8917,0.5389,SDY404
+SDY404.SUB120458,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",182.156,0.312,SDY404
+SDY404.SUB120458,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.5958,0.0011,SDY404
+SDY404.SUB120458,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",1.1939,0.0068,SDY404
+SDY404.SUB120458,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",585.8721,0.6643,SDY404
+SDY404.SUB120458,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",132.6214,0.2388,SDY404
+SDY404.SUB120458,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",177.126,0.319,SDY404
+SDY404.SUB120458,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",222.9032,0.2527,SDY404
+SDY404.SUB120458,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",10.6854,0.0609,SDY404
+SDY404.SUB120458,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",35.1006,0.2002,SDY404
+SDY404.SUB120458,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",12.917,0.0708,SDY404
+SDY404.SUB120458,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",19.6352,0.1076,SDY404
+SDY404.SUB120458,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",101.466,0.556,SDY404
+SDY404.SUB120458,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",881.6761,0.3523,SDY404
+SDY404.SUB120458,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",79.2902,0.4004,SDY404
+SDY404.SUB120459,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",227.6494,0.2988,SDY404
+SDY404.SUB120459,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",10.1557,0.0142,SDY404
+SDY404.SUB120459,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",8.6716,0.0245,SDY404
+SDY404.SUB120459,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",611.7329,0.5191,SDY404
+SDY404.SUB120459,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",90.6411,0.1271,SDY404
+SDY404.SUB120459,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",93.468,0.1311,SDY404
+SDY404.SUB120459,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",351.9708,0.2987,SDY404
+SDY404.SUB120459,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",8.2641,0.0233,SDY404
+SDY404.SUB120459,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",43.5961,0.123,SDY404
+SDY404.SUB120459,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",9.059,0.0397,SDY404
+SDY404.SUB120459,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",40.9385,0.1796,SDY404
+SDY404.SUB120459,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",125.0577,0.5485,SDY404
+SDY404.SUB120459,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",1178.2375,0.4749,SDY404
+SDY404.SUB120459,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",36.6391,0.3713,SDY404
+SDY404.SUB120460,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",128.1546,0.3092,SDY404
+SDY404.SUB120460,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",5.0082,0.0076,SDY404
+SDY404.SUB120460,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",1.0375,0.0021,SDY404
+SDY404.SUB120460,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",705.4956,0.5112,SDY404
+SDY404.SUB120460,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",71.532,0.1079,SDY404
+SDY404.SUB120460,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",149.1325,0.225,SDY404
+SDY404.SUB120460,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",477.6907,0.3462,SDY404
+SDY404.SUB120460,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",35.461,0.0706,SDY404
+SDY404.SUB120460,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",94.8544,0.1888,SDY404
+SDY404.SUB120460,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",6.6057,0.0514,SDY404
+SDY404.SUB120460,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",22.9029,0.1782,SDY404
+SDY404.SUB120460,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",74.2113,0.5775,SDY404
+SDY404.SUB120460,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",1379.7631,0.5262,SDY404
+SDY404.SUB120460,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",76.3314,0.5208,SDY404
+SDY404.SUB120461,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",76.1376,0.2753,SDY404
+SDY404.SUB120461,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",1.8147,0.0044,SDY404
+SDY404.SUB120461,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",2.6198,0.013,SDY404
+SDY404.SUB120461,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",359.3209,0.5391,SDY404
+SDY404.SUB120461,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",71.447,0.1729,SDY404
+SDY404.SUB120461,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",117.5452,0.2845,SDY404
+SDY404.SUB120461,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",185.8271,0.2788,SDY404
+SDY404.SUB120461,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",16.9538,0.0841,SDY404
+SDY404.SUB120461,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",50.8001,0.2521,SDY404
+SDY404.SUB120461,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",8.3296,0.1089,SDY404
+SDY404.SUB120461,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",36.0231,0.4709,SDY404
+SDY404.SUB120461,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",20.8587,0.2727,SDY404
+SDY404.SUB120461,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",666.3099,0.6198,SDY404
+SDY404.SUB120461,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",62.3836,0.6361,SDY404
+SDY404.SUB120462,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",29.7965,0.5931,SDY404
+SDY404.SUB120462,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",1.4837,0.0113,SDY404
+SDY404.SUB120462,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.141,0.0017,SDY404
+SDY404.SUB120462,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",100.8476,0.3813,SDY404
+SDY404.SUB120462,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",6.6098,0.0502,SDY404
+SDY404.SUB120462,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",14.0811,0.1069,SDY404
+SDY404.SUB120462,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",95.2415,0.3601,SDY404
+SDY404.SUB120462,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",1.3214,0.0159,SDY404
+SDY404.SUB120462,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",9.9546,0.1199,SDY404
+SDY404.SUB120462,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",1.7709,0.059,SDY404
+SDY404.SUB120462,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",8.7059,0.2902,SDY404
+SDY404.SUB120462,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",10.935,0.3645,SDY404
+SDY404.SUB120462,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",264.2914,0.5827,SDY404
+SDY404.SUB120462,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",5.5172,0.3755,SDY404
+SDY404.SUB120466,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",171.7537,0.5073,SDY404
+SDY404.SUB120466,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",2.139,0.0052,SDY404
+SDY404.SUB120466,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",1.1725,0.0101,SDY404
+SDY404.SUB120466,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",360.9602,0.64,SDY404
+SDY404.SUB120466,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",130.2941,0.3152,SDY404
+SDY404.SUB120466,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",149.4183,0.3615,SDY404
+SDY404.SUB120466,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",136.6004,0.2422,SDY404
+SDY404.SUB120466,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",15.1156,0.1304,SDY404
+SDY404.SUB120466,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",46.0414,0.3973,SDY404
+SDY404.SUB120466,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",6.0939,0.0354,SDY404
+SDY404.SUB120466,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",9.1119,0.053,SDY404
+SDY404.SUB120466,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",133.3817,0.7755,SDY404
+SDY404.SUB120466,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",563.7014,0.4027,SDY404
+SDY404.SUB120466,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",88.2433,0.5345,SDY404
+SDY404.SUB120467,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",172.7497,0.4995,SDY404
+SDY404.SUB120467,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",2.1574,0.0052,SDY404
+SDY404.SUB120467,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",1.0079,0.0031,SDY404
+SDY404.SUB120467,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",347.8851,0.3409,SDY404
+SDY404.SUB120467,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",41.8209,0.1011,SDY404
+SDY404.SUB120467,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",136.2857,0.3294,SDY404
+SDY404.SUB120467,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",280.2616,0.2746,SDY404
+SDY404.SUB120467,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",7.174,0.0221,SDY404
+SDY404.SUB120467,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",54.7006,0.1682,SDY404
+SDY404.SUB120467,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",9.6457,0.0558,SDY404
+SDY404.SUB120467,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",31.4692,0.1819,SDY404
+SDY404.SUB120467,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",96.371,0.5571,SDY404
+SDY404.SUB120467,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",1020.3073,0.6146,SDY404
+SDY404.SUB120467,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",61.3617,0.4304,SDY404
+SDY404.SUB120469,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",59.2294,0.4587,SDY404
+SDY404.SUB120469,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.8301,0.005,SDY404
+SDY404.SUB120469,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.4026,0.0038,SDY404
+SDY404.SUB120469,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",155.8705,0.5004,SDY404
+SDY404.SUB120469,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",39.3611,0.2383,SDY404
+SDY404.SUB120469,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",29.5499,0.1789,SDY404
+SDY404.SUB120469,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",110.3999,0.3544,SDY404
+SDY404.SUB120469,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",17.2585,0.162,SDY404
+SDY404.SUB120469,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",37.2259,0.3494,SDY404
+SDY404.SUB120469,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",2.2408,0.0377,SDY404
+SDY404.SUB120469,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",7.6576,0.1287,SDY404
+SDY404.SUB120469,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",24.1124,0.4052,SDY404
+SDY404.SUB120469,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",311.2938,0.5876,SDY404
+SDY404.SUB120469,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",17.9061,0.5244,SDY404
+SDY404.SUB120470,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",66.6673,0.3346,SDY404
+SDY404.SUB120470,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",1.6711,0.0043,SDY404
+SDY404.SUB120470,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",1.1863,0.0076,SDY404
+SDY404.SUB120470,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",378.9761,0.6025,SDY404
+SDY404.SUB120470,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",71.6921,0.1853,SDY404
+SDY404.SUB120470,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",90.1265,0.2329,SDY404
+SDY404.SUB120470,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",161.7796,0.2572,SDY404
+SDY404.SUB120470,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",13.1466,0.0843,SDY404
+SDY404.SUB120470,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",42.5933,0.2731,SDY404
+SDY404.SUB120470,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",2.5265,0.0377,SDY404
+SDY404.SUB120470,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",6.4906,0.0969,SDY404
+SDY404.SUB120470,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",35.1838,0.5251,SDY404
+SDY404.SUB120470,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",628.7559,0.5119,SDY404
+SDY404.SUB120470,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",47.4682,0.433,SDY404
+SDY404.SUB120471,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",120.2812,0.5625,SDY404
+SDY404.SUB120471,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",1.0339,0.0032,SDY404
+SDY404.SUB120471,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",1.3144,0.0053,SDY404
+SDY404.SUB120471,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",318.1624,0.501,SDY404
+SDY404.SUB120471,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",82.075,0.251,SDY404
+SDY404.SUB120471,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",47.2954,0.1447,SDY404
+SDY404.SUB120471,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",255.1738,0.4018,SDY404
+SDY404.SUB120471,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",27.9759,0.1131,SDY404
+SDY404.SUB120471,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",65.8682,0.2663,SDY404
+SDY404.SUB120471,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",6.9724,0.0579,SDY404
+SDY404.SUB120471,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",25.6623,0.213,SDY404
+SDY404.SUB120471,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",54.3284,0.4509,SDY404
+SDY404.SUB120471,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",634.8065,0.6129,SDY404
+SDY404.SUB120471,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",51.8724,0.6437,SDY404
+SDY404.SUB120472,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",151.777,0.554,SDY404
+SDY404.SUB120472,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",1.51,0.0064,SDY404
+SDY404.SUB120472,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",2.0478,0.007,SDY404
+SDY404.SUB120472,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",237.8872,0.3743,SDY404
+SDY404.SUB120472,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",36.4613,0.1554,SDY404
+SDY404.SUB120472,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",76.4815,0.3259,SDY404
+SDY404.SUB120472,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",230.1537,0.3622,SDY404
+SDY404.SUB120472,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",16.6475,0.0572,SDY404
+SDY404.SUB120472,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",92.3646,0.3172,SDY404
+SDY404.SUB120472,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",9.107,0.0599,SDY404
+SDY404.SUB120472,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",29.9121,0.1968,SDY404
+SDY404.SUB120472,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",67.2793,0.4426,SDY404
+SDY404.SUB120472,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",635.2427,0.4854,SDY404
+SDY404.SUB120472,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",24.5494,0.3061,SDY404
+SDY404.SUB120473,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",88.2315,0.463,SDY404
+SDY404.SUB120473,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",2.2705,0.0055,SDY404
+SDY404.SUB120473,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",1.4254,0.0077,SDY404
+SDY404.SUB120473,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",402.7623,0.5812,SDY404
+SDY404.SUB120473,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",98.7407,0.2383,SDY404
+SDY404.SUB120473,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",71.1729,0.1718,SDY404
+SDY404.SUB120473,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",188.9216,0.2726,SDY404
+SDY404.SUB120473,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",17.8176,0.0959,SDY404
+SDY404.SUB120473,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",38.8594,0.2092,SDY404
+SDY404.SUB120473,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",4.6787,0.0529,SDY404
+SDY404.SUB120473,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",15.4316,0.1744,SDY404
+SDY404.SUB120473,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",29.9114,0.338,SDY404
+SDY404.SUB120473,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",692.7834,0.5668,SDY404
+SDY404.SUB120473,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",43.5195,0.4013,SDY404
+SDY404.SUB120474,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",269.2724,0.5447,SDY404
+SDY404.SUB120474,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",1.5118,0.0027,SDY404
+SDY404.SUB120474,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",2.3221,0.0092,SDY404
+SDY404.SUB120474,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",498.7971,0.5445,SDY404
+SDY404.SUB120474,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",175.3625,0.3091,SDY404
+SDY404.SUB120474,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",85.077,0.1499,SDY404
+SDY404.SUB120474,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",261.8059,0.2858,SDY404
+SDY404.SUB120474,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",24.1125,0.0958,SDY404
+SDY404.SUB120474,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",44.5656,0.177,SDY404
+SDY404.SUB120474,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",11.8503,0.044,SDY404
+SDY404.SUB120474,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",19.8356,0.0736,SDY404
+SDY404.SUB120474,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",145.3617,0.5394,SDY404
+SDY404.SUB120474,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",915.7188,0.4376,SDY404
+SDY404.SUB120474,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",120.4777,0.6833,SDY404
+SDY404.SUB120478,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",199.2368,0.4736,SDY404
+SDY404.SUB120478,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.6717,0.0009,SDY404
+SDY404.SUB120478,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.3805,0.0058,SDY404
+SDY404.SUB120478,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",642.1998,0.8063,SDY404
+SDY404.SUB120478,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",292.68,0.4099,SDY404
+SDY404.SUB120478,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",93.8657,0.1315,SDY404
+SDY404.SUB120478,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",87.8051,0.1102,SDY404
+SDY404.SUB120478,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",26.0834,0.4006,SDY404
+SDY404.SUB120478,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",18.2626,0.2805,SDY404
+SDY404.SUB120478,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",20.2474,0.1015,SDY404
+SDY404.SUB120478,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",34.832,0.1746,SDY404
+SDY404.SUB120478,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",56.5462,0.2834,SDY404
+SDY404.SUB120478,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",796.2709,0.5418,SDY404
+SDY404.SUB120478,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",184.9982,0.7574,SDY404
+SDY404.SUB120479,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",65.0293,0.0587,SDY404
+SDY404.SUB120479,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.8072,0.0027,SDY404
+SDY404.SUB120479,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",2.4462,0.0188,SDY404
+SDY404.SUB120479,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",294.3545,0.5887,SDY404
+SDY404.SUB120479,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",83.0716,0.2813,SDY404
+SDY404.SUB120479,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",77.2027,0.2614,SDY404
+SDY404.SUB120479,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",136.9731,0.2739,SDY404
+SDY404.SUB120479,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",21.4412,0.1644,SDY404
+SDY404.SUB120479,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",47.0878,0.361,SDY404
+SDY404.SUB120479,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",3.1034,0.0474,SDY404
+SDY404.SUB120479,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",12.3108,0.188,SDY404
+SDY404.SUB120479,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",17.7983,0.2717,SDY404
+SDY404.SUB120479,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",499.7786,0.5573,SDY404
+SDY404.SUB120479,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",35.2045,0.2835,SDY404
+SDY404.SUB120480,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",44.5522,0.1044,SDY404
+SDY404.SUB120480,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.7342,0.0013,SDY404
+SDY404.SUB120480,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.662,0.0036,SDY404
+SDY404.SUB120480,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",511.0345,0.6522,SDY404
+SDY404.SUB120480,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",111.1568,0.1927,SDY404
+SDY404.SUB120480,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",80.174,0.139,SDY404
+SDY404.SUB120480,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",208.5976,0.2662,SDY404
+SDY404.SUB120480,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",18.7561,0.1008,SDY404
+SDY404.SUB120480,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",55.0915,0.296,SDY404
+SDY404.SUB120480,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",5.625,0.125,SDY404
+SDY404.SUB120480,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",14.3182,0.3182,SDY404
+SDY404.SUB120480,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",9.7159,0.2159,SDY404
+SDY404.SUB120480,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",783.3415,0.683,SDY404
+SDY404.SUB120480,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",29.2752,0.397,SDY404
+SDY404.SUB120481,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",19.5954,0.1907,SDY404
+SDY404.SUB120481,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.165,0.001,SDY404
+SDY404.SUB120481,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.7965,0.0029,SDY404
+SDY404.SUB120481,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",155.834,0.3274,SDY404
+SDY404.SUB120481,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",43.1181,0.2552,SDY404
+SDY404.SUB120481,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",78.4266,0.4641,SDY404
+SDY404.SUB120481,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",284.8679,0.5985,SDY404
+SDY404.SUB120481,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",13.4588,0.0484,SDY404
+SDY404.SUB120481,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",58.5869,0.2107,SDY404
+SDY404.SUB120481,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",0.4734,0.0237,SDY404
+SDY404.SUB120481,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",3.787,0.1893,SDY404
+SDY404.SUB120481,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",2.2485,0.1124,SDY404
+SDY404.SUB120481,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",475.8329,0.6659,SDY404
+SDY404.SUB120481,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",10.0832,0.1933,SDY404
+SDY404.SUB120482,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",157.7821,0.5642,SDY404
+SDY404.SUB120482,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.4128,0.0009,SDY404
+SDY404.SUB120482,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.2073,0.0023,SDY404
+SDY404.SUB120482,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",369.9926,0.6649,SDY404
+SDY404.SUB120482,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",139.0224,0.3028,SDY404
+SDY404.SUB120482,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",54.5975,0.1189,SDY404
+SDY404.SUB120482,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",106.3634,0.1911,SDY404
+SDY404.SUB120482,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",13.5808,0.1502,SDY404
+SDY404.SUB120482,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",18.1422,0.2007,SDY404
+SDY404.SUB120482,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",10.4355,0.066,SDY404
+SDY404.SUB120482,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",15.001,0.0949,SDY404
+SDY404.SUB120482,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",87.1528,0.5516,SDY404
+SDY404.SUB120482,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",556.285,0.5701,SDY404
+SDY404.SUB120482,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",72.1677,0.5423,SDY404
+SDY404.SUB120483,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",44.6223,0.2446,SDY404
+SDY404.SUB120483,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.9878,0.0263,SDY404
+SDY404.SUB120483,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",340.4824,0.8428,SDY404
+SDY404.SUB120483,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",40.9957,0.1217,SDY404
+SDY404.SUB120483,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",49.7804,0.1478,SDY404
+SDY404.SUB120483,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",38.8171,0.0961,SDY404
+SDY404.SUB120483,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",4.939,0.1316,SDY404
+SDY404.SUB120483,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",10.8657,0.2895,SDY404
+SDY404.SUB120483,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",4.1814,0.0929,SDY404
+SDY404.SUB120483,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",6.969,0.1549,SDY404
+SDY404.SUB120483,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",12.146,0.2699,SDY404
+SDY404.SUB120483,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",403.7982,0.5963,SDY404
+SDY404.SUB120483,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",25.9578,0.5763,SDY404
+SDY404.SUB120484,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",60.7582,0.5164,SDY404
+SDY404.SUB120484,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.9574,0.0025,SDY404
+SDY404.SUB120484,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",3.4406,0.0286,SDY404
+SDY404.SUB120484,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",349.1508,0.667,SDY404
+SDY404.SUB120484,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",46.0364,0.122,SDY404
+SDY404.SUB120484,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",64.148,0.1701,SDY404
+SDY404.SUB120484,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",125.9448,0.2406,SDY404
+SDY404.SUB120484,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",7.4612,0.0621,SDY404
+SDY404.SUB120484,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",15.6225,0.13,SDY404
+SDY404.SUB120484,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",0.4763,0.0078,SDY404
+SDY404.SUB120484,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",3.7083,0.0608,SDY404
+SDY404.SUB120484,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",7.9269,0.13,SDY404
+SDY404.SUB120484,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",523.265,0.5299,SDY404
+SDY404.SUB120484,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",2.8966,0.0676,SDY404
+SDY404.SUB120485,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",100.6054,0.2107,SDY404
+SDY404.SUB120485,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",1.2174,0.0019,SDY404
+SDY404.SUB120485,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",1.4909,0.0082,SDY404
+SDY404.SUB120485,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",571.5727,0.6488,SDY404
+SDY404.SUB120485,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",103.7486,0.1622,SDY404
+SDY404.SUB120485,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",148.7923,0.2326,SDY404
+SDY404.SUB120485,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",170.2304,0.1932,SDY404
+SDY404.SUB120485,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",10.7749,0.0594,SDY404
+SDY404.SUB120485,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",30.8338,0.1698,SDY404
+SDY404.SUB120485,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",3.2078,0.0318,SDY404
+SDY404.SUB120485,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",5.9573,0.059,SDY404
+SDY404.SUB120485,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",66.1726,0.6552,SDY404
+SDY404.SUB120485,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",880.7972,0.5944,SDY404
+SDY404.SUB120485,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",33.2168,0.2186,SDY404
+SDY404.SUB120486,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",85.6142,0.2285,SDY404
+SDY404.SUB120486,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",2.207,0.0084,SDY404
+SDY404.SUB120486,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",1.5157,0.008,SDY404
+SDY404.SUB120486,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",221.0566,0.4785,SDY404
+SDY404.SUB120486,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",35.0954,0.1343,SDY404
+SDY404.SUB120486,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",109.0076,0.4172,SDY404
+SDY404.SUB120486,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",179.4796,0.3885,SDY404
+SDY404.SUB120486,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",4.5471,0.0241,SDY404
+SDY404.SUB120486,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",66.6912,0.3535,SDY404
+SDY404.SUB120486,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",7.0401,0.0819,SDY404
+SDY404.SUB120486,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",9.4904,0.1104,SDY404
+SDY404.SUB120486,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",29.3338,0.3411,SDY404
+SDY404.SUB120486,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",461.7884,0.5768,SDY404
+SDY404.SUB120486,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",21.6279,0.2047,SDY404
+SDY404.SUB120487,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",210.2961,0.5922,SDY404
+SDY404.SUB120487,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.9474,0.0022,SDY404
+SDY404.SUB120487,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.6476,0.0048,SDY404
+SDY404.SUB120487,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",358.8833,0.6103,SDY404
+SDY404.SUB120487,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",122.2179,0.2819,SDY404
+SDY404.SUB120487,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",45.8639,0.1058,SDY404
+SDY404.SUB120487,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",154.8262,0.2633,SDY404
+SDY404.SUB120487,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",13.1253,0.0975,SDY404
+SDY404.SUB120487,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",30.1365,0.2239,SDY404
+SDY404.SUB120487,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",22.8419,0.1085,SDY404
+SDY404.SUB120487,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",10.412,0.0495,SDY404
+SDY404.SUB120487,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",119.0518,0.5656,SDY404
+SDY404.SUB120487,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",587.7869,0.5737,SDY404
+SDY404.SUB120487,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",26.4146,0.6106,SDY404
+SDY404.SUB120488,"B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+ || percentile",19.5541,0.1082,SDY404
+SDY404.SUB120488,"CD38plusHLADRplus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD38+, HLA-DR+ || percentile",0.8994,0.0017,SDY404
+SDY404.SUB120488,"CD38plusHLADRplus_CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD38+, HLA-DR+ || percentile",0.4056,0.0025,SDY404
+SDY404.SUB120488,"CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8- || percentile",535.1653,0.601,SDY404
+SDY404.SUB120488,"CD4_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7+ || percentile",104.1061,0.2011,SDY404
+SDY404.SUB120488,"CD4_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RA-, CCR7- || percentile",44.9253,0.0868,SDY404
+SDY404.SUB120488,"CD8_T_cells || singlet, CD3+, viable[live/dead stain], CD4-, CD8+ || percentile",208.8461,0.2345,SDY404
+SDY404.SUB120488,"CD8_Tcm_(central_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7+ || percentile",2.3886,0.015,SDY404
+SDY404.SUB120488,"CD8_Tem_(effector_memory) || singlet, CD3+, viable[live/dead stain], CD4-, CD8+, CD45RA-, CCR7- || percentile",49.9805,0.3133,SDY404
+SDY404.SUB120488,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27+ || percentile",1.4508,0.0725,SDY404
+SDY404.SUB120488,"Memory_non-class_switched_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD-, CD27+ || percentile",3.5751,0.1788,SDY404
+SDY404.SUB120488,"Naive_B_cells || singlet, CD3-, viable[live/dead stain], CD19+, CD20+, IgD+, CD27- || percentile",7.4611,0.3731,SDY404
+SDY404.SUB120488,"T_cells || singlet, CD3+, viable[live/dead stain] || percentile",890.3741,0.7482,SDY404
+SDY404.SUB120488,"Th1_CXCR3plus_CD4_T_cells || singlet, CD3+, viable[live/dead stain], CD4+, CD8-, CD45RO+, CXCR5-, CXCR3+, CCR6- || percentile",95.3825,0.5711,SDY404

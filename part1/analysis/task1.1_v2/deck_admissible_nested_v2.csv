@@ -1,0 +1,4 @@
+held_out,picked,p,alpha,on_held_out,fixed_baseline
+SDY56,cyto_MIP1B + cyto_IFNG + cyto_IL4 + cyto_IL13 + cyto_IL10 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age,9,0.1,0.1654,0.4261
+SDY180,cyto_IL4 + cyto_IL10 + cyto_VEGFA + cyto_MIP1A + cyto_IL15 + age + sex,7,0.1,0.4696,0.676
+SDY519,cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_IL10 + cyto_IL6 + cyto_IL15 + sex,9,1.0,0.2696,0.5956

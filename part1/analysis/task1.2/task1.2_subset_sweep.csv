@@ -1,0 +1,1024 @@
+n_features,features,SDY296,SDY301,mean,alpha
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7614,0.8291,0.7952353184060501,1000/0.1
+4,flow_Classical_monocytes + flow_Conventional_DCs + age + sex,0.7483,0.8315,0.7898911240374655,0.1/10
+4,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + sex,0.7511,0.8272,0.7891492269541052,1/10
+3,flow_Classical_monocytes + age + sex,0.7467,0.8313,0.7890251146348708,0.1/10
+4,flow_Classical_monocytes + flow_T_cells + age + sex,0.7462,0.8244,0.7852967950528927,0.1/1
+2,flow_Classical_monocytes + sex,0.7387,0.8313,0.7850354106451669,10/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + age + sex,0.7454,0.8208,0.7831283306893064,0.1/10
+3,flow_Classical_monocytes + flow_Conventional_DCs + sex,0.7328,0.8321,0.7824505422066399,0.1/10
+4,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + sex,0.7369,0.8278,0.7823521457667799,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + age + sex,0.7362,0.8257,0.7809341504463456,0.1/1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + sex,0.73,0.8317,0.7808472235301505,10/10
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + age + sex,0.732,0.8287,0.7803758864734476,0.1/1
+6,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + age + sex,0.7336,0.8268,0.7802100009417083,0.1/1
+4,flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7277,0.8326,0.7801579655238193,0.1/100
+7,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.739,0.8197,0.7793479756894393,0.1/10
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + age + sex,0.7367,0.822,0.779315378095866,0.1/0.1
+5,flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7328,0.825,0.7788858142516679,0.1/1
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + age + sex,0.7431,0.8146,0.7788743447280033,0.1/0.1
+4,flow_CD8_T_cells + flow_Classical_monocytes + age + sex,0.7254,0.8313,0.7783430039527601,0.1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7313,0.825,0.7781136134794673,1/1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + age + sex,0.7382,0.8178,0.7780237889993988,0.1/1
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + sex,0.7238,0.8321,0.7779460377021354,1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + age + sex,0.7475,0.8083,0.7778727534825096,1/10
+6,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7308,0.8242,0.777480978700491,0.1/1
+4,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + sex,0.7246,0.83,0.7773002431539018,100/100
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7305,0.824,0.7772584699413969,1/1
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7266,0.8266,0.7766412888364109,1/10
+6,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7274,0.8248,0.7760893029185714,0.1/1
+5,flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7259,0.8263,0.7760675711895224,0.1/1
+3,flow_Classical_monocytes + flow_T_cells + sex,0.7387,0.8129,0.7758421648665552,10/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + sex,0.7161,0.8353,0.7756797805578295,1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.731,0.8199,0.7754520803301292,1/1
+3,flow_CD4_T_cells + flow_Classical_monocytes + sex,0.7251,0.8253,0.775212427651452,0.1/1
+4,flow_CD4_T_cells + flow_Classical_monocytes + age + sex,0.7354,0.8131,0.7742628718238475,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7284,0.8193,0.773883653151946,1/1
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + age + sex,0.7194,0.8283,0.7738819629063532,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7295,0.8178,0.7736479846235945,1/1
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7153,0.8304,0.7728546557814852,0.1/100
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7248,0.8205,0.7726447031325081,1/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + age + sex,0.7282,0.8167,0.7724416321977299,1/0.1
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + age + sex,0.722,0.8225,0.7722608966511406,0.1/100
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + sex,0.7611,0.7831,0.772123503830821,100/100
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + sex,0.7223,0.8214,0.7718267449974767,0.1/1
+7,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7246,0.8182,0.77139029943908,0.1/1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_T_cells + sex,0.7295,0.8129,0.7712089602333506,1/0.1
+6,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7351,0.8071,0.7711322955225395,0.1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.732,0.8101,0.7710888320644419,1/1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7223,0.8195,0.7708886586935368,1/0.1
+6,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7176,0.824,0.7708234635063904,100/1
+4,flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + sex,0.721,0.8205,0.7707142012020062,0.1/1
+4,flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7246,0.8165,0.7705460217655341,0.1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + sex,0.7238,0.8173,0.7705351559010097,10/100
+6,flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7272,0.8135,0.7703320849662314,0.1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + sex,0.7356,0.8047,0.7701701835848178,0.1/10
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + sex,0.7225,0.8173,0.7698916552575091,10/10
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7228,0.8167,0.7697389294950272,1/0.1
+6,flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7138,0.8257,0.7697372392494345,0.1/100
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7212,0.8182,0.7697171977659782,1/0.1
+4,flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + sex,0.7197,0.8195,0.7696016574065356,1/1
+3,flow_CD8_T_cells + flow_Classical_monocytes + sex,0.7076,0.8313,0.7694626950724514,0.1/10
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7199,0.8189,0.7694489316440536,0.1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + age + sex,0.7228,0.8159,0.7693636949734511,1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7068,0.8319,0.7693580205775329,0.1/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7341,0.8043,0.769210365551829,1/1
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + sex,0.7084,0.83,0.7691921350457936,0.1/10
+9,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7308,0.8071,0.7689443933346374,1/0.1
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7138,0.8238,0.7687991529454945,1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_T_cells + age + sex,0.7364,0.8009,0.7686801113630384,0.1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + sex,0.7254,0.8118,0.7685869063917845,1/10
+4,flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + sex,0.7295,0.8077,0.7685823185823187,0.1/100
+6,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.722,0.815,0.7685085514353808,1/0.1
+3,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + sex,0.7205,0.8161,0.768299202445544,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + sex,0.714,0.8225,0.7682711926614366,1/0.1
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7117,0.8248,0.7682385950678634,0.1/1
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7158,0.8195,0.7676711554760336,1/0.1
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7122,0.8225,0.7673702917605357,1/0.1
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7135,0.8208,0.7671695147304904,1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7097,0.8246,0.7671151854078684,1/0.1
+6,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7256,0.8083,0.7669332425429987,0.1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7369,0.7968,0.7668737217517706,1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7086,0.825,0.7667880021538559,10/1
+8,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7138,0.8193,0.7665477458160386,0.1/0.1
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + age + sex,0.7282,0.8049,0.7665316884829081,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7282,0.8049,0.7665316884829081,1/1
+4,flow_CD4_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7027,0.8302,0.7664545408447848,0.1/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7063,0.8265,0.7663801700387067,1/1000
+6,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + age + sex,0.7441,0.7886,0.7663497456180384,0.1/100
+8,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7197,0.8129,0.7663183553427457,0.1/1
+5,flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7228,0.8098,0.7662680101704493,0.1/100
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7236,0.8088,0.7661850674045797,1/0.1
+7,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7264,0.8058,0.766099830733977,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + age + sex,0.7127,0.8191,0.7659391366708441,0.1/1
+4,flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.6947,0.8362,0.7654667130276886,0.1/100
+4,flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7032,0.8274,0.7653048116462751,0.1/100
+4,flow_CD4_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7143,0.8163,0.7653042079871348,0.1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + sex,0.7302,0.8,0.7651222651222652,0.1/100
+3,flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.694,0.836,0.7649868040111943,0.1/100
+6,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7254,0.8043,0.7648345611760247,0.1/1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + sex,0.7246,0.8047,0.7646360780507122,10/10
+5,flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7197,0.8096,0.7646297999956537,0.1/100
+7,flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7266,0.8024,0.7645399755155853,0.1/100
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7233,0.8054,0.7643678119287877,1/10
+6,flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7236,0.8043,0.7639336602751238,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + age + sex,0.7385,0.7889,0.7637059600474236,0.1/1000
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.705,0.822,0.7634852622657502,0.1/1
+7,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7251,0.8013,0.7632049229610206,0.1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.6988,0.8274,0.763116909458373,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + sex,0.697,0.8291,0.763060286231018,0.1/1
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7104,0.8156,0.7629984715350571,0.1/1
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7215,0.8043,0.7629040592455227,1/0.1
+4,flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7125,0.8131,0.762808560369536,0.1/0.1
+8,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7197,0.8058,0.7627536273877737,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7089,0.8161,0.7625076966540382,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7156,0.8094,0.7624767893060578,1/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7246,0.8002,0.7623846709212564,1/1
+5,flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + age + sex,0.7163,0.8081,0.7622062292794001,10/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7197,0.8047,0.7621907756054098,1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7127,0.8113,0.7619991741942962,0.1/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7351,0.7886,0.7618452411135339,0.1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7156,0.8079,0.7617263202629059,1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + sex,0.7097,0.8137,0.7616742848450166,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + sex,0.713,0.8103,0.7616588311710264,1/10
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.6911,0.8321,0.761601121357219,0.1/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7014,0.8216,0.7614958432031604,0.1/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7115,0.8111,0.7612618649204017,0.1/1
+6,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7148,0.8077,0.7612464112464113,1/1
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7115,0.8107,0.7610742476596137,1/0.1
+3,flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7053,0.8163,0.7607997034826304,1/10
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7181,0.8034,0.760761914420451,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7006,0.8208,0.7607345082954841,1/1
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7254,0.7957,0.7605193641779008,0.1/0.1
+5,flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7233,0.7976,0.7604278494522398,0.1/0.1
+6,flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.697,0.8236,0.7603398359495921,1000/100
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.714,0.8066,0.7602974590779469,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + sex,0.7356,0.7846,0.7601326601326602,0.1/100
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.6942,0.8255,0.7598622208378307,0.1/1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7184,0.8013,0.7598587196148173,0.1/0.1
+7,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7228,0.7968,0.7597952146732636,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.6991,0.8201,0.7595870730017071,1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7079,0.8109,0.7593662544882058,0.1/1
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7035,0.8152,0.7593359507993656,0.1/1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7027,0.8159,0.7593250849348411,0.1/1
+8,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7411,0.7775,0.759270634880391,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7241,0.7944,0.7592192031216423,1/100
+7,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7117,0.806,0.7588577320284637,1/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7048,0.8122,0.7584785133565622,0.1/1
+4,flow_CD8_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.6896,0.8272,0.7583898961947744,0.1/10
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7122,0.8038,0.7579894287211361,1/1
+6,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7089,0.8069,0.7579110737647324,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7127,0.803,0.7578715944569604,0.1/1
+6,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.705,0.8107,0.7578567444421104,0.1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7266,0.7886,0.7575981368664296,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.7024,0.8124,0.757414020828655,1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + sex,0.7094,0.8053,0.7573241963485866,0.1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7086,0.8054,0.7570319045928804,1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7166,0.7974,0.7569878374756424,0.1/0.1
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7102,0.8036,0.756866019061141,1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7024,0.8113,0.7568511690462911,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7063,0.8073,0.7568116897385191,1/1
+9,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7272,0.7863,0.756729833559102,1/0.1
+9,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7341,0.779,0.7565462004486395,0.1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7166,0.7964,0.7565187943236724,0.1/10
+8,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7328,0.7801,0.7564655515875028,0.1/0.1
+8,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7133,0.7996,0.7564404393672687,0.1/0.1
+10,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7272,0.7854,0.7562607904071319,1/0.1
+6,flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7153,0.7972,0.7562505282017478,0.1/0.1
+4,flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7148,0.7976,0.7561807452051356,0.1/100
+6,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7102,0.8021,0.756115550017989,0.1/1
+6,flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.712,0.8002,0.75607836461495,0.1/10
+8,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7094,0.8023,0.7558232582622828,1/1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.703,0.8086,0.7557952484781754,0.1/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7066,0.8049,0.7557208776720974,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + age + sex,0.6883,0.8231,0.7556826056826058,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + age + sex,0.7127,0.7985,0.7556201873275046,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7001,0.8111,0.755599059257596,1/0.1
+7,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7086,0.8023,0.7554371578761823,0.1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7032,0.8073,0.7552672881941175,0.1/10
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.703,0.8075,0.7552323966958113,0.1/0.1
+6,flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7228,0.7874,0.7551047831535638,0.1/100
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + age + sex,0.6883,0.8218,0.7550259452698478,0.1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.6885,0.8214,0.7549670281377598,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + age + sex,0.6911,0.8186,0.7548468999688512,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.714,0.7955,0.7547627498847012,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.6903,0.8191,0.7547422254739329,0.1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.6958,0.8131,0.7544430520040277,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7091,0.7996,0.7543812373080667,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.697,0.8116,0.7543360836043763,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + sex,0.6914,0.8173,0.7543189396847936,0.1/10
+7,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7282,0.7803,0.7542427579012945,1/100
+7,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7102,0.7979,0.7540517601493212,0.1/100
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7086,0.7992,0.7539362197898785,0.1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.703,0.8049,0.7539190758702954,0.1/1
+6,flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7076,0.8002,0.7538904624270479,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7012,0.8066,0.7538624526429405,0.1/1
+7,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7086,0.7987,0.7536547938986964,0.1/0.1
+9,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7272,0.7801,0.7536341487561,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7058,0.8009,0.753364796047723,1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7058,0.8006,0.753177178786935,0.1/1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.6991,0.8071,0.7531142775045215,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7189,0.7872,0.7530804725926677,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + age + sex,0.6932,0.8128,0.7529684334562384,0.1/0.1
+6,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.6983,0.8073,0.752821985748815,0.1/100
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7032,0.8023,0.7527344551734796,1/0.1
+5,flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7133,0.7919,0.7525942855211148,0.1/100
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.7006,0.8043,0.7524793488208124,0.1/10
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.705,0.7996,0.7523220352488645,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + age + sex,0.6911,0.8128,0.7519388324266374,0.1/0.1
+6,flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7076,0.7962,0.7519204811887741,0.1/0.1
+5,flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7058,0.7977,0.7517700493310251,1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + age + sex,0.6981,0.8054,0.7517551993161751,0.1/0.1
+2,flow_Classical_monocytes + flow_Conventional_DCs,0.6795,0.8238,0.7516820358283773,0.1/1
+3,flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells,0.6764,0.8266,0.7515447637398858,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7269,0.7762,0.7515354673891259,0.1/100
+6,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.731,0.772,0.7515308795796602,1/100
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.6988,0.8039,0.7513908306591234,1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + age + sex,0.7006,0.8017,0.7511660279952964,0.1/0.1
+5,flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7032,0.7972,0.7502016221528418,0.1/1
+6,flow_CD4_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7024,0.7977,0.7500969476579233,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7042,0.7953,0.7497783363637023,1/1
+4,flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.6973,0.8015,0.7493991176918007,1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + age,0.6813,0.8174,0.7493934432958823,0.1/1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.6942,0.8045,0.7493556542337031,0.1/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.7063,0.7919,0.7491193820462114,1/10
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.6919,0.8062,0.7490416307489479,0.1/1
+9,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7099,0.788,0.7489512026097394,0.1/0.1
+4,flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.6873,0.8099,0.7486012010402255,0.1/10
+6,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.704,0.7929,0.7484301240398801,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.694,0.8026,0.7482888678010631,0.1/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.6865,0.8094,0.7479336747629433,0.1/10
+9,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.6901,0.8054,0.7477654953264711,0.1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.6929,0.8024,0.7476802586558684,0.1/1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.6906,0.8043,0.7474600438015073,0.1/0.1
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.688,0.8066,0.747298746079234,0.1/1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.6929,0.8011,0.7470235982431105,0.1/1
+3,flow_Classical_monocytes + flow_Conventional_DCs + age,0.6677,0.8259,0.7467937248425054,0.1/0.1
+7,flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7161,0.776,0.7460362533533267,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7091,0.7826,0.745844651942213,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.6901,0.8011,0.7456078968274091,0.1/1
+8,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7081,0.7811,0.7445793823842606,0.1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.6986,0.7897,0.7441326746204796,0.1/0.1
+5,flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.6831,0.8045,0.7438215486995976,0.1/10
+9,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7019,0.7854,0.7436481777945194,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + age + sex,0.6849,0.8021,0.7435029374053765,0.1/100
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.6896,0.7968,0.743192898070947,1/0.1
+2,flow_Classical_monocytes + flow_T_cells,0.6662,0.8188,0.7424567961153328,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.6885,0.7953,0.7419276285129945,0.1/100
+4,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells,0.6757,0.8081,0.7418716089447799,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.6762,0.8075,0.741847583310998,0.1/1
+4,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + age,0.6654,0.818,0.7416954612076565,0.1/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.6875,0.7938,0.7406623589550421,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.6875,0.7938,0.7406623589550421,1/1
+2,flow_Classical_monocytes + age,0.6625,0.8188,0.7406549943135311,0.1/10
+3,flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells,0.6566,0.8246,0.740602958895642,0.1/1
+4,flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.653,0.8281,0.7405835210713261,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.6885,0.7912,0.7398638386443266,0.1/0.1
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs,0.6579,0.8201,0.7389950524096865,0.1/1
+1,flow_Classical_monocytes,0.6592,0.8188,0.7389818926404293,0.1/0.1
+7,flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7037,0.7741,0.7389205608717805,0.1/0.1
+6,flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7035,0.7741,0.7387918607430803,1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.6837,0.7938,0.73873185702454,1/1
+3,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs,0.6641,0.8131,0.7386129361739118,0.1/1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7055,0.7715,0.7385081409471654,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.7053,0.7717,0.7384732494488593,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.6865,0.7904,0.7384590030931495,0.1/1
+4,flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6492,0.8263,0.7377149328368842,0.1/0.1
+2,flow_CD4_T_cells + flow_Classical_monocytes,0.6767,0.7983,0.7375083606790925,100/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells,0.6505,0.8244,0.7374203471764449,0.1/1
+6,flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.6834,0.7914,0.7373836447007179,0.1/1
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.6528,0.8218,0.73726532750923,0.1/0.1
+4,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + age,0.6664,0.8081,0.7372384043115752,0.1/1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells,0.6571,0.8165,0.7368265880461004,0.1/1
+6,flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.687,0.7859,0.7364649962210938,0.1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.6911,0.7816,0.7363665997812341,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells,0.6548,0.8163,0.7355744782574052,0.1/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.651,0.8201,0.7355201489347831,0.1/1
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + age,0.6682,0.8008,0.7344807686271102,10/1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6533,0.8154,0.7343332343332344,0.1/1
+4,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells,0.644,0.8238,0.7339214180677596,0.1/1
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6484,0.8193,0.733857913126206,0.1/1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.6937,0.7737,0.7337136385916875,0.1/0.1
+2,flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells,0.6484,0.8188,0.733576487235024,0.1/0.1
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6533,0.8129,0.7331137221381124,0.1/1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6399,0.8261,0.7329879195732856,0.1/1
+4,flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + age,0.6618,0.8041,0.732951820756699,0.1/0.1
+3,flow_CD4_T_cells + flow_Classical_monocytes + age,0.6618,0.8041,0.732951820756699,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells,0.6471,0.8186,0.7328391779611292,0.1/1
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6476,0.8173,0.7324399178057717,0.1/1
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6425,0.8221,0.7323049396220128,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + age,0.668,0.7964,0.7321944699993481,0.1/0.1
+3,flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells,0.6456,0.8188,0.7321607858193226,10/0.1
+3,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes,0.6698,0.794,0.7318758587051271,100/0.1
+3,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs,0.6556,0.8075,0.7315515730149877,0.1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + age,0.668,0.7951,0.7315378095865901,0.1/1
+4,flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6355,0.8274,0.7314566777981413,0.1/100
+3,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes,0.6394,0.8229,0.7311357725991874,0.1/0.1
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6651,0.797,0.7310601944748287,0.1/0.1
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells,0.6456,0.8163,0.7309412736242006,1/1
+2,flow_CD8_T_cells + flow_Classical_monocytes,0.6427,0.8188,0.7307450844036212,0.1/0.1
+2,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes,0.6489,0.8124,0.7306443940590284,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs,0.6515,0.8084,0.7299614141077557,0.1/1
+3,flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells,0.6595,0.8,0.7297297297297298,0.1/0.1
+4,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells,0.6538,0.8054,0.7296187771797529,0.1/1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6548,0.8043,0.7295707259121894,0.1/0.1
+3,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes,0.645,0.8141,0.7295581698020723,1/1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age,0.662,0.7968,0.7294219843000331,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + age,0.6713,0.7872,0.7292709487831439,0.1/0.1
+9,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.6875,0.7704,0.7289362801557925,0.1/0.1
+3,flow_CD8_T_cells + flow_Classical_monocytes + age,0.6476,0.8099,0.7287813812204058,0.1/1
+3,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs,0.6499,0.8075,0.7287201701835848,0.1/1
+6,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6494,0.8079,0.7286503871869727,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.6502,0.8064,0.7282860185299211,0.1/1
+5,flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6445,0.812,0.7282688746103382,0.1/0.1
+4,flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6615,0.7942,0.727851263217117,0.1/1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells,0.6474,0.8079,0.7276207861573717,0.1/1
+3,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_T_cells,0.6407,0.8144,0.7275578848749582,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + age,0.662,0.7931,0.7275458116921533,0.1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + age,0.644,0.8111,0.7275424312009678,1/0.1
+3,flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6265,0.8283,0.7274212164456068,0.1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs,0.6556,0.7989,0.727236376016864,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6515,0.8019,0.7266781120439658,0.1/1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.6378,0.8146,0.7262359920896506,0.1/1
+4,flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.6322,0.8201,0.7261250395396737,10/1
+6,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6402,0.8114,0.7257995465312539,0.1/1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + age,0.6425,0.8088,0.7256445268640391,10/1
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + age,0.644,0.8069,0.7254786413323,1/1
+3,flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.6327,0.818,0.7253505448627402,0.1/0.1
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells,0.6456,0.8047,0.7251251385397728,1/1
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6427,0.8075,0.7251165665799812,0.1/1
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6384,0.8111,0.724711028369565,0.1/1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs,0.6461,0.8024,0.724256835232445,0.1/1
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells,0.6435,0.8047,0.7240955375101717,1/0.1
+4,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells,0.6358,0.8122,0.7239868788649277,0.1/1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6453,0.8024,0.7238707348463447,10/0.1
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6371,0.8101,0.7235984845740944,0.1/0.1
+4,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells,0.6515,0.7957,0.7235824272409639,0.1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells,0.6548,0.7916,0.7231917390453977,0.1/0.1
+6,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6332,0.8129,0.7230751120995025,0.1/1
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6571,0.7887,0.7229429107477888,0.1/1
+3,flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells,0.6178,0.8274,0.7225763689178324,0.1/10
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6363,0.8088,0.722555723775236,1/1
+4,flow_CD4_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6278,0.8167,0.7222485820046796,0.1/10
+4,flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6425,0.8019,0.7221736075394612,1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6468,0.7974,0.7221101025979075,0.1/1
+3,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells,0.6314,0.8128,0.7220804025682075,0.1/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6319,0.8122,0.7220563769344258,0.1/1
+4,flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6399,0.8039,0.7219185011867939,0.1/10
+4,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_T_cells + age,0.6561,0.7876,0.7218652584506244,0.1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + age,0.6543,0.7893,0.7218086352232694,0.1/0.1
+4,flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6332,0.8101,0.7216679826435926,0.1/10
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6618,0.7811,0.7214133592182373,0.1/1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes,0.634,0.8084,0.7212098053561469,0.1/0.1
+3,flow_CD8_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells,0.636,0.806,0.7210198941906258,1/0.1
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.634,0.8079,0.720928379464965,1/1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.635,0.8066,0.7207865195670073,0.1/0.1
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6425,0.7989,0.7206726694531573,0.1/1
+4,flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.6317,0.8094,0.7205205473498157,0.1/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6314,0.8096,0.7204856558515096,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6435,0.7974,0.7204370009248058,0.1/1
+8,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6425,0.7983,0.7203912435619754,0.1/1
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6409,0.7994,0.7201818945721385,0.1/1
+4,flow_CD8_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + age,0.645,0.7953,0.7201773067626727,1/0.1
+4,flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6453,0.7949,0.7201183896305847,0.1/1
+4,flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6208,0.8191,0.7199931907248981,1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.6224,0.8174,0.7199211138235528,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6613,0.778,0.7196550208745331,0.1/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6605,0.7788,0.7196441550100088,1/0.1
+5,flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6687,0.77,0.7193535534998949,0.1/100
+4,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells,0.6695,0.769,0.7192706107340255,0.1/10
+3,flow_Classical_monocytes + flow_T_cells + age,0.6589,0.7795,0.7192471887593839,0.1/10
+6,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6476,0.7899,0.7187438577682481,0.1/10
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells,0.6203,0.8169,0.7186100869027698,0.1/0.1
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6412,0.7957,0.7184344220929587,1/1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6252,0.8111,0.7181473218058585,0.1/1
+5,flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6317,0.8041,0.7178939056987839,0.1/10
+3,flow_CD4_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells,0.626,0.8096,0.7177829531488069,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + age,0.6355,0.7998,0.7176668091302238,0.1/1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6347,0.8006,0.7176559432656995,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + age,0.6466,0.7886,0.7175723968406896,0.1/1
+4,flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6422,0.7927,0.7174482845214553,0.1/1
+3,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + age,0.6422,0.7919,0.7170730499998793,0.1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6391,0.7949,0.7170295865417817,0.1/1
+3,flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells,0.6384,0.7957,0.7170187206772574,0.1/0.1
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.634,0.8,0.7169884169884171,0.1/1
+6,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6347,0.7987,0.7167178569617595,0.1/1
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6353,0.7977,0.7165062140671897,0.1/0.1
+4,flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + age,0.6734,0.7589,0.7161354466232517,0.1/100
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6546,0.7775,0.7160273916371478,0.1/0.1
+4,flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.643,0.7886,0.7157705950388877,0.1/100
+6,flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6427,0.7874,0.7150790431278237,0.1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + age,0.6474,0.7827,0.7150504296845761,1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells,0.6505,0.7795,0.7150000845122797,0.1/0.1
+7,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6528,0.7771,0.7149388734754589,0.1/10
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6355,0.7938,0.714664932957616,0.1/10
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6378,0.7912,0.7145099132904011,0.1/1
+3,flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6242,0.8045,0.714349219227268,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells,0.6252,0.8034,0.7143011679597047,0.1/0.1
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + age,0.67,0.7585,0.7142747276893618,0.1/1000
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.6322,0.7955,0.7138361089580603,0.1/0.1
+4,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells,0.6381,0.7893,0.7137005271151613,0.1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + age,0.6605,0.7664,0.713452785404005,0.1/10
+7,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6345,0.7917,0.7131182375084815,0.1/1
+6,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6345,0.7916,0.7130244288780876,0.1/1
+4,flow_CD4_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6219,0.8036,0.7127218749169969,1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + age,0.6322,0.7931,0.7126165967629383,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.636,0.7891,0.7125771174551663,0.1/1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6373,0.7878,0.7125639576859091,1/1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells,0.6288,0.7962,0.7125382418065346,0.1/1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.6167,0.8083,0.7124930881028443,0.1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6327,0.7916,0.7121235279771867,1/0.1
+6,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6386,0.7848,0.7117065202431058,0.1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + age,0.6327,0.7906,0.7116544848252166,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells,0.6149,0.8079,0.7114045699411554,0.1/1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + age,0.645,0.7769,0.710984060984061,1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6268,0.7951,0.7109457889945695,0.1/1
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6345,0.7872,0.7108668303790255,10/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6445,0.7769,0.7107266607266609,1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6317,0.7897,0.7106706411584461,0.1/0.1
+6,flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6371,0.7842,0.7106528935797229,0.1/1
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6219,0.7981,0.710001424635571,1/0.1
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6347,0.7846,0.7096822096822097,0.1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells,0.6422,0.7771,0.7096621681987536,1/0.1
+3,flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6237,0.7955,0.7095890047109561,1/10
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6373,0.7816,0.7094682728829071,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells,0.652,0.7668,0.7093932984176887,10/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.626,0.7925,0.7092463677829532,0.1/1
+9,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6237,0.7946,0.709119961558986,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6486,0.7692,0.7089397089397089,1/0.1
+4,flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6306,0.7872,0.7089363284485237,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.6149,0.8019,0.7084026937685475,0.1/1
+4,flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + age,0.6443,0.7724,0.7083465534685047,1/100
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells,0.6072,0.8092,0.7082002264929095,1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.6077,0.8081,0.7078947749679458,0.1/0.1
+4,flow_CD4_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6229,0.7929,0.7078895834993396,1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6293,0.7863,0.7078237846530531,1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6252,0.7902,0.7077345638321249,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6283,0.7871,0.7076842186598284,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.636,0.779,0.7075114514138905,0.1/1
+5,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6489,0.7659,0.7073798537213172,0.1/10
+4,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6196,0.7949,0.707248376760572,0.1/1
+6,flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6651,0.7478,0.7064823333116017,0.1/1000
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells,0.6317,0.7809,0.7062616355299283,0.1/0.1
+3,flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6252,0.7872,0.7062336257458209,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6265,0.7856,0.7060328487157757,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6214,0.7906,0.705991679162411,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6363,0.7756,0.7059515961954987,0.1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6311,0.7795,0.70534757485977,1/1
+2,flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells,0.6229,0.7872,0.7050753245875198,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6309,0.7792,0.705031257470282,0.1/1
+3,flow_CD4_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells,0.6227,0.7872,0.7049466244588196,1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6229,0.7867,0.7047938986963378,0.1/1
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6131,0.7964,0.7047813425862207,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.6288,0.7807,0.7047521254838329,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6376,0.7715,0.7045313069703315,1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6247,0.7842,0.7044752874021167,0.1/10
+5,flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6332,0.7756,0.7044071946510972,0.1/10
+4,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6245,0.7842,0.7043465872734167,1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells,0.6057,0.803,0.7043323409177069,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6314,0.7769,0.7041629541629543,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.6116,0.7966,0.7041029504444138,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6335,0.7745,0.7039730429974334,0.1/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6188,0.7887,0.7037665915714697,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells,0.6327,0.7743,0.7034931339809389,0.1/10
+5,flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6311,0.7752,0.7031899763607081,0.1/1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6219,0.7841,0.7029657773560213,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6324,0.7732,0.7028015820698749,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells,0.6265,0.7784,0.7024681207608038,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6255,0.779,0.7022347461371852,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + age,0.6577,0.7463,0.701999560536146,0.1/1000
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.5918,0.8118,0.7017915395964177,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6304,0.7732,0.7017719810402738,0.1/1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.627,0.7762,0.7015998174534761,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells,0.6435,0.7593,0.7013938489548246,0.1/10
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6255,0.7769,0.7012028512028513,1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells,0.6422,0.76,0.7011255828328999,1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + age,0.626,0.7754,0.7007097824170996,1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6322,0.7679,0.7000462402901427,0.1/1
+6,flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6391,0.7604,0.6997687985492864,0.1/100
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6093,0.7899,0.6995675385919289,1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + age,0.6587,0.7403,0.6995124848783386,0.1/1000
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6255,0.7734,0.6994204872253653,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6201,0.7784,0.6992506175433005,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6247,0.7732,0.698940578208871,0.1/10
+4,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6232,0.7743,0.6987312292190342,1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6139,0.7833,0.6986008388447413,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6051,0.7912,0.6981649969454848,0.1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6121,0.7841,0.6980751724654164,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6077,0.7882,0.6979510601461822,1/10
+5,flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6432,0.7525,0.6978880381319406,0.1/100
+6,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6134,0.7818,0.6975929695441891,0.1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6157,0.7792,0.6974379498769745,0.1/1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6299,0.7649,0.6973870010455376,0.1/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6314,0.763,0.6972211155137986,0.1/1
+3,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells,0.6268,0.7666,0.6966868771746821,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6131,0.7797,0.696432374481155,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6106,0.7801,0.6953329904549417,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells,0.6242,0.7664,0.6953060672572868,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.5997,0.7908,0.6952746769819942,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.5979,0.7923,0.6951242451242452,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.608,0.7814,0.6947026495806985,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells,0.6227,0.7655,0.6940648233331161,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.6154,0.7711,0.6932754786413324,0.1/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6255,0.7585,0.6920096054242396,0.1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells + age,0.618,0.7657,0.6918420296469077,0.1/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.61,0.7692,0.6896346896346897,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6595,0.7195,0.6894858272907054,0.1/1000
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Th1_CXCR3plus_CD4_T_cells,0.608,0.7707,0.6893555576482406,1/0.1
+4,flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6185,0.7557,0.6871275724934263,1/100
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6139,0.7597,0.6867809514150978,0.1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6232,0.7417,0.6824085275304788,1/10
+6,sero_hai_H1N1_A_California_7_2009 + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.642,0.7195,0.6807342185390965,0.1/1000
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.5933,0.7561,0.6747025771416015,0.1/10
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Classical_monocytes + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.6432,0.6989,0.6710587698392577,0.1/1000
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.5192,0.488,0.5035844072429438,0.1/1
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + sex,0.523,0.482,0.5025130330008379,0.1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.5153,0.4826,0.49893345503101605,1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.5215,0.4386,0.480071038607624,0.1/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.4705,0.4874,0.4789786570274376,0.1/0.1
+4,flow_CD4_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.5215,0.4336,0.4775382055869861,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + sex,0.5099,0.4428,0.4763433226847862,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.4618,0.4852,0.4734771490869052,0.1/0.1
+3,flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.5372,0.3876,0.46240579899116485,10/0.1
+3,flow_CD4_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.4855,0.4261,0.4557678423532083,0.1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + age + sex,0.416,0.4795,0.4477542672664624,0.1/0.1
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.4541,0.4356,0.44485066680188634,1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + age + sex,0.4216,0.4563,0.4389533999290097,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_T_cells + sex,0.4283,0.4413,0.4347949128436934,0.1/1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.4855,0.3799,0.4326909192762852,0.1/10
+5,flow_CD4_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.4178,0.4458,0.431769614696444,0.1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.4265,0.4366,0.43154879618294256,0.1/0.1
+4,flow_CD4_T_cells + flow_CD8_T_cells + age + sex,0.3861,0.4702,0.42813462081754766,1/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.3912,0.4623,0.42676866091500243,0.1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.4036,0.4499,0.4267548974866049,0.1/0.1
+1,sex,0.4424,0.4096,0.4260338487733185,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.4242,0.4255,0.4248557858313956,1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.4049,0.4373,0.42111321989370776,0.1/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3959,0.445,0.42045486923535713,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.4551,0.3846,0.4198495198495199,0.1/1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_T_cells + sex,0.4687,0.3694,0.419072127608713,0.1/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.4265,0.4109,0.41869701381896507,1/0.1
+4,flow_CD4_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.4075,0.4281,0.41780359829140323,0.1/1
+4,flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.4126,0.4225,0.4175633419535859,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + age + sex,0.3722,0.4623,0.4172448513911929,10/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + sex,0.4036,0.4283,0.4159669049912953,0.1/1
+4,sero_hai_H1N1_A_California_7_2009 + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.4355,0.3955,0.41550921063116186,0.1/0.1
+3,flow_CD8_T_cells + flow_T_cells + sex,0.4456,0.3839,0.4147123805660391,0.1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_T_cells + age + sex,0.3812,0.4437,0.4124623014866918,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.4064,0.418,0.41222313173532693,0.1/0.1
+2,flow_T_cells + sex,0.4502,0.3709,0.41055618738545574,0.1/0.1
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.384,0.4356,0.4098442317954513,1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.3905,0.4289,0.40968462431877073,0.1/0.1
+4,flow_CD8_T_cells + flow_T_cells + age + sex,0.3768,0.4403,0.40858584395169767,0.1/0.1
+3,sero_hai_H1N1_A_California_7_2009 + flow_T_cells + sex,0.4479,0.3674,0.4076155222496687,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.4142,0.3974,0.4057651862529912,0.1/0.1
+3,flow_CD4_T_cells + flow_CD8_T_cells + sex,0.4108,0.3994,0.40512397951422346,1/10
+2,flow_CD4_T_cells + sex,0.4265,0.3824,0.40443810199907765,0.1/0.1
+3,flow_CD4_T_cells + flow_T_cells + sex,0.4337,0.3747,0.40419555175652744,100/0.1
+3,flow_CD4_T_cells + age + sex,0.3748,0.4317,0.4032410459239728,0.1/1
+3,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + sex,0.4265,0.3769,0.4017176517176517,0.1/10
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.356,0.4473,0.40163205285156506,0.1/1
+4,flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.3701,0.43,0.40008016593382456,0.1/0.1
+5,flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.3761,0.4238,0.3999445840909256,0.1/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.3616,0.4341,0.3978968515553882,1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.39,0.4019,0.395918781284635,1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.3658,0.4257,0.3957346652468604,0.1/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.3539,0.4375,0.39572440304147627,0.1/0.1
+2,flow_CD8_T_cells + sex,0.3593,0.4308,0.3950499950499951,0.1/0.1
+3,flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.4088,0.3704,0.38955404077355293,100/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.3928,0.3816,0.3872031506177848,1/1
+5,flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.3336,0.4375,0.38555709287416606,0.1/0.1
+3,sero_hai_H1N1_A_California_7_2009 + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.4126,0.3565,0.3845427040548992,100/10
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.3385,0.4296,0.3840624328429207,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + age + sex,0.3501,0.418,0.3840378035499987,0.1/1
+2,age + sex,0.3423,0.4176,0.3799349310522908,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.3619,0.3976,0.37973286875725903,0.1/1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + sex,0.3506,0.4073,0.37894811187494115,1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_T_cells + age + sex,0.408,0.3499,0.378942799674507,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.3367,0.4199,0.378283483161532,0.1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.348,0.4081,0.37803634510951584,0.1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.3254,0.4266,0.3759977881929102,0.1/0.1
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.3122,0.4386,0.3754378339744194,1/0.1
+4,flow_CD8_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3514,0.3981,0.37473758937173574,1000/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3946,0.3544,0.3745018001115562,1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.3514,0.3964,0.37389331169818973,1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.3375,0.4088,0.3731348743543865,0.1/0.1
+4,flow_CD4_T_cells + flow_T_cells + age + sex,0.392,0.3537,0.37283956430297893,0.1/0.1
+3,flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3982,0.3475,0.3728326825887802,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3982,0.3469,0.3725512566975982,0.1/0.1
+3,flow_T_cells + age + sex,0.3889,0.3522,0.3705446937154254,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + sex,0.3532,0.3854,0.3692595034058449,0.1/0.1
+5,flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3771,0.3591,0.3680954071197974,100/0.1
+6,flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.3194,0.4154,0.3674091674091674,1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.3163,0.4107,0.363519550104916,0.1/1
+4,flow_CD4_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3797,0.3465,0.3630972301704009,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.3161,0.4079,0.3619837205203059,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3817,0.3394,0.36056210324503013,0.1/1
+3,flow_CD8_T_cells + age + sex,0.3076,0.4135,0.3605508751850215,1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_T_cells + age + sex,0.3673,0.3507,0.3589834138614627,0.1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.348,0.3685,0.35824272409638264,0.1/10
+4,flow_CD4_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3447,0.3702,0.35741390009682694,0.1/10
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3498,0.3649,0.35736126101979765,0.1/1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + age + sex,0.3042,0.4043,0.3542811506226141,0.1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.348,0.3597,0.3538337184678648,0.1/1
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3243,0.379,0.3516555955580346,1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.3076,0.3947,0.35117001214562193,0.1/1
+5,flow_CD4_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.3236,0.3784,0.3509880692807522,1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3282,0.3717,0.3499275609031707,0.1/0.1
+2,sero_hai_H1N1_A_California_7_2009 + sex,0.3631,0.3356,0.34938400003811015,0.1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3447,0.3518,0.3482206543182153,0.1/10
+5,flow_CD4_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3297,0.3657,0.3476978855027636,0.1/0.1
+3,sero_hai_H1N1_A_California_7_2009 + age + sex,0.322,0.367,0.34449354205451765,10/100
+4,flow_CD4_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.3403,0.3486,0.34443800541361524,1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3601,0.3283,0.3442165832409735,0.1/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + age + sex,0.3169,0.3713,0.34407713797957706,0.1/0.1
+3,flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.3153,0.372,0.34368017172895227,0.1/1
+5,flow_CD8_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2816,0.4047,0.34314315655779076,1000/0.1
+5,flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.3102,0.3754,0.3427947245020416,1/0.1
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3632,0.3214,0.34229006546079715,0.1/10
+3,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + sex,0.3441,0.34,0.3420533103459933,10/1000
+3,flow_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3601,0.3218,0.34093328117718363,0.1/1
+4,flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.3439,0.3375,0.3407050980221712,0.1/0.1
+4,flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + sex,0.3362,0.3443,0.34022120485535123,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.3151,0.3636,0.33933008323252223,0.1/1
+4,flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.2919,0.3844,0.3381598296232443,1/0.1
+5,flow_CD4_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.3627,0.3128,0.33771746820527315,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.3241,0.3507,0.33736179223984103,1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.339,0.3328,0.3359145798170189,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.2883,0.3811,0.3346694724743505,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2963,0.3698,0.33303065864041476,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.3338,0.3298,0.33183963915671233,1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.3274,0.336,0.331717820742211,0.1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.3261,0.3368,0.33144955462028636,1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + sex,0.3163,0.3463,0.3313431898797753,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.3006,0.3619,0.33127859835176915,0.1/0.1
+6,flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.3006,0.3585,0.3295900430046772,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + age + sex,0.296,0.3629,0.3294310391871368,10/10
+6,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.2849,0.3732,0.32905640832470107,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.3344,0.3212,0.32778184241598884,0.1/0.1
+5,flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.3076,0.345,0.3263107250912129,0.1/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3429,0.3079,0.32536853390511933,1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2903,0.3598,0.32509869826943005,0.1/10
+4,sero_hai_H1N1_A_California_7_2009 + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.3143,0.3356,0.3249664969177165,100/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3194,0.3295,0.32444481468871716,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2919,0.355,0.3234318746513869,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.306,0.3366,0.3213171359512823,0.1/0.1
+5,flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.2641,0.378,0.3210707222902345,1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + age + sex,0.3089,0.3315,0.3202000043463459,0.1/0.1
+6,flow_CD4_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2816,0.3574,0.3195033816985037,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + sex,0.2734,0.363,0.31819923649191945,1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.3006,0.3356,0.3181453900966097,1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + sex,0.323,0.3122,0.3176162224942713,1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3506,0.2846,0.31759726759726764,1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_T_cells + sex,0.3274,0.3066,0.3169898657703536,0.1/1
+4,flow_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2782,0.3557,0.31698600235185603,0.1/1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.2916,0.3413,0.3164551445039251,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.34,0.2921,0.3160729075363222,0.1/10
+2,flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.2582,0.3726,0.31539016904870565,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2963,0.3328,0.31455035845279755,0.1/0.1
+4,flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3194,0.3066,0.3130001617806496,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.3359,0.2889,0.31241895876042225,0.1/1
+3,flow_CD8_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3542,0.2705,0.31236342211951973,10/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3145,0.3092,0.3118681801608631,0.1/0.1
+5,flow_CD4_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2855,0.3375,0.311490168807242,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + age + sex,0.2656,0.354,0.30983541837200373,1/0.1
+4,flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.2754,0.3402,0.3077841846134529,0.1/0.1
+5,flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3457,0.2687,0.3071782315684755,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + sex,0.3089,0.3017,0.30528443211370043,0.1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2903,0.3199,0.3051174599955088,0.1/1
+4,flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3313,0.2784,0.30484907314175613,0.1/100
+5,flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3261,0.2812,0.3036822000236635,1/10
+3,flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.3042,0.2996,0.30193593486276415,10/10
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.2453,0.3559,0.3006061945086336,0.1/0.1
+4,flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + sex,0.2893,0.3114,0.30038127111297847,10/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.288,0.3126,0.3003006222518418,0.1/0.1
+4,flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3691,0.231,0.30003440857099395,100/10
+6,flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.2919,0.3081,0.29997971705288784,0.1/0.1
+3,sero_hai_H1N1_A_California_7_2009 + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3331,0.2638,0.2984329008719253,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.2842,0.3116,0.29790107716936987,0.1/0.1
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + sex,0.2754,0.3197,0.29755904390050736,1/0.1
+2,flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3331,0.261,0.2970257714160153,0.1/1
+5,flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + age + sex,0.296,0.2972,0.29659801854923806,1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + age + sex,0.2932,0.2994,0.2963080206982647,0.1/0.1
+8,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2494,0.3405,0.2949730888755279,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.277,0.3098,0.2933593872618263,0.1/1
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2847,0.2985,0.2915918732991904,1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_T_cells + age + sex,0.2849,0.2974,0.29115772164552656,0.1/0.1
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.1815,0.3989,0.2901707389512268,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.269,0.3103,0.28965110916330433,0.1/1000
+5,flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.3073,0.2719,0.28959665910885424,0.1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.2906,0.285,0.2877977548709256,0.1/100
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3073,0.2645,0.28593812252348844,1/10
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + age + sex,0.2569,0.3129,0.28491552393991426,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.2605,0.3086,0.2845597272426541,1/10
+5,flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2628,0.3024,0.28262234359795335,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2896,0.2752,0.2824049055756373,10/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.227,0.3371,0.2820876223315248,10/100
+6,flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.1943,0.3696,0.2819715990447698,100/0.1
+9,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2507,0.3105,0.2806072086559892,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3071,0.2535,0.2802747132015425,0.1/0.1
+4,flow_CD8_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2723,0.2867,0.27950432340676246,100/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2865,0.2715,0.2789843314233559,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.242,0.3133,0.27763853373609476,0.1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2548,0.2968,0.2758183806964295,0.1/0.1
+4,flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2631,0.2811,0.27205685986173794,0.1/1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2337,0.3099,0.2718315742705987,0.1/0.1
+3,flow_Conventional_DCs + flow_T_cells + sex,0.2505,0.291,0.27072241096631344,10/100
+3,flow_CD4_T_cells + flow_Conventional_DCs + sex,0.2793,0.2621,0.2706902963000524,10/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2945,0.2454,0.26993463578829435,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.2672,0.2722,0.2697070562924222,0.1/1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.2358,0.3034,0.2695778732364098,1/10
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.242,0.2966,0.26928956563102907,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.3269,0.2116,0.26926529853359127,0.1/100
+6,flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.286,0.2447,0.2653122970196141,1/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.2466,0.2779,0.26222530490823176,0.1/0.1
+3,flow_CD8_T_cells + flow_Conventional_DCs + sex,0.2623,0.2617,0.26200847054505594,0.1/0.1
+5,flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + age + sex,0.1918,0.331,0.2613600198966053,10/0.1
+7,flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2268,0.2949,0.2608519803641755,0.1/0.1
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2412,0.2801,0.260648305770257,1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.2167,0.3043,0.2605231068645703,0.1/10
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.1879,0.328,0.25792857987979945,0.1/0.1
+4,flow_Conventional_DCs + flow_T_cells + age + sex,0.2165,0.2974,0.25692348741129234,100/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.2965,0.2148,0.255673430063674,0.1/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2129,0.2981,0.2554969201310665,0.1/10
+6,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.2309,0.2782,0.2545622143183119,0.1/0.1
+3,flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.2306,0.2737,0.25218210706015587,100/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.2268,0.2775,0.25212777773753386,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.2849,0.2171,0.2510076278368961,0.1/0.1
+5,flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.2206,0.2784,0.24950801780070075,0.1/0.1
+5,flow_CD4_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.2407,0.2574,0.24904006123518319,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + age + sex,0.2239,0.2737,0.24883590371395253,0.1/1
+4,flow_CD4_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.2813,0.2159,0.24864297425273038,1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2221,0.2689,0.2454959784228077,0.1/0.1
+4,flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + sex,0.21,0.2809,0.24545082471911744,100/0.1
+2,flow_Conventional_DCs + sex,0.26,0.2306,0.24527793674135143,1/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2386,0.2503,0.24444573225061034,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + age + sex,0.2976,0.1901,0.243805491366467,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2347,0.2518,0.24326569936326037,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2088,0.2762,0.24246210831576692,0.1/0.1
+6,flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.236,0.2478,0.2419392187684871,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.2358,0.2462,0.24096624096624097,0.1/0.1
+4,flow_CD4_T_cells + flow_Conventional_DCs + age + sex,0.2664,0.2146,0.24052170637536496,100/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.1974,0.2831,0.2402702219775391,0.1/0.1
+4,flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2306,0.2477,0.23914270743539037,0.1/10
+4,flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.2167,0.261,0.23885331324355716,10/0.1
+5,flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.1936,0.2812,0.2374016337430972,100/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.2448,0.228,0.23637130832252787,0.1/100
+3,flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.2167,0.2552,0.2359452457013433,0.1/100
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age + sex,0.2126,0.2583,0.23548079035883918,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + sex,0.2347,0.2345,0.23463530536701271,0.1/100
+3,flow_CD4_T_cells + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.218,0.2503,0.23414972195460002,0.1/0.1
+6,flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.1912,0.2762,0.23371049956415815,10/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2322,0.2332,0.23269164366725348,0.1/10
+4,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.2523,0.2122,0.2322236871017359,0.1/10
+5,flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.227,0.234,0.23049287561482687,1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2224,0.2373,0.22986482864531646,0.1/0.1
+6,flow_CD4_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2291,0.2268,0.22795774868945606,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.2005,0.2529,0.22671143402850719,0.1/0.1
+3,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + sex,0.2363,0.2171,0.22668330351257182,1/10
+6,flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.1856,0.2672,0.22637628247384345,0.1/0.1
+4,flow_CD8_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.235,0.2133,0.2241636302611913,1/1000
+7,flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2036,0.2424,0.22300255227084498,1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.2404,0.2,0.22020592020592022,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + age,0.1511,0.2809,0.21597849524678797,0.1/0.1
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + age,0.1398,0.2908,0.21528754699486408,0.1/0.1
+3,flow_Conventional_DCs + age + sex,0.2188,0.2105,0.21464839269717317,10/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells,0.2278,0.1991,0.21343057074764393,0.1/0.1
+3,flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.2286,0.1979,0.21325381935138035,0.1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.1979,0.2274,0.21266645900792247,0.1/10
+4,flow_CD8_T_cells + flow_Conventional_DCs + age + sex,0.1678,0.2555,0.21167983850910682,1000/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + age,0.1575,0.2651,0.21131607351119547,0.1/0.1
+3,flow_CD4_T_cells + flow_CD8_T_cells + age,0.1161,0.3051,0.210576591064396,1/0.1
+5,flow_CD8_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.1647,0.2555,0.21013543696470527,10/1
+4,flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.2311,0.1867,0.20891230281474182,1000/10
+3,flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells,0.1866,0.2295,0.20803554827945075,0.1/0.1
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.2275,0.1882,0.20786097005609205,0.1/1
+3,flow_CD4_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.1516,0.2629,0.2072302669863646,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + sex,0.1964,0.2161,0.2062657404120819,0.1/1
+2,flow_CD4_T_cells + age,0.1624,0.2484,0.20541240785143228,0.1/0.1
+5,flow_CD4_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2291,0.1732,0.2011284803967731,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.2299,0.1713,0.20057649447893353,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + age + sex,0.2234,0.1749,0.19914135523891624,10/1
+6,flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.1789,0.2159,0.19742032303007917,1/0.1
+3,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.269,0.1235,0.19621771329088405,0.1/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.0667,0.3246,0.19562226391494686,0.1/0.1
+2,flow_CD4_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.236,0.1537,0.19484728631070097,0.1/0.1
+5,flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.1789,0.2047,0.1917918052064394,1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.069,0.3118,0.19040157820645628,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.1562,0.2235,0.18984705692022766,0.1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.1328,0.2462,0.1894861894861895,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.2705,0.1023,0.18638953882856324,0.1/0.1
+4,flow_CD4_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.1117,0.2377,0.17471139056504914,1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age + sex,0.1377,0.2064,0.17204406228796476,0.1/10
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + age,0.0628,0.2765,0.1696767526035819,0.1/0.1
+3,flow_CD4_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.2299,0.1073,0.1685877515145808,0.1/0.1
+3,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + age,0.1387,0.1897,0.16420989469769962,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.0734,0.2529,0.16313357045064364,0.1/0.1
+4,flow_CD4_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.1586,0.1595,0.1590166151141761,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.097,0.2084,0.15274133688767835,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.1367,0.1649,0.15079755445609105,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0937,0.2075,0.15059919206260672,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + age,0.061,0.2386,0.14982650836309375,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0795,0.2169,0.14821111650379945,0.1/0.1
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells,0.1063,0.1891,0.1477122525903014,0.1/0.1
+5,flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.1138,0.1816,0.14769221110684527,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.1537,0.1417,0.14765949278144402,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.0646,0.2263,0.1454369405588918,0.1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.13,0.1553,0.1426671109597939,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.1346,0.1475,0.14104375079984838,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.1238,0.1563,0.1400473510229608,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.0638,0.2143,0.13904708782757563,0.1/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0659,0.2109,0.13838813351008478,1/0.1
+1,age,0.0501,0.2239,0.1369973479412629,0.1/0.1
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0963,0.172,0.1341563622051427,0.1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0597,0.2079,0.1337983923349777,0.1/0.1
+3,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells,0.0844,0.1754,0.12992471163202873,0.1/0.1
+2,flow_CD8_T_cells + age,0.034,0.222,0.12796402674451457,0.1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0947,0.1595,0.1270989831965442,1/0.1
+2,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells,0.1668,0.0837,0.12523633255340572,10/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0394,0.2103,0.1248505943627895,0.1/0.1
+3,sero_hai_H1N1_A_California_7_2009 + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.0978,0.1478,0.12282724965651796,1/100
+3,sero_hai_H1N1_A_California_7_2009 + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.1519,0.0932,0.12255596523889208,0.1/1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0996,0.1443,0.12194578657993295,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells,0.0752,0.166,0.12060107547912427,0.1/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.0713,0.1692,0.12026532026532027,1/1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.079,0.1597,0.11934208397623033,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.1058,0.1302,0.11799894238918632,0.1/1000
+2,flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.1493,0.0625,0.1058843485672754,0.1/100
+3,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_T_cells,0.1622,0.045,0.10359515237564018,0.1/100
+7,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0293,0.1771,0.10322716176374716,0.1/0.1
+2,sero_hai_H1N1_A_California_7_2009 + age,0.0597,0.1419,0.10083183113383969,10/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0515,0.149,0.10022407827285876,0.1/0.1
+8,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0239,0.1749,0.0993987554963165,0.1/0.1
+2,flow_Tfh__CXCR5plus_CD4_T_cells + age,0.0819,0.1161,0.0989941831405246,10/0.1
+3,flow_CD4_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0806,0.1169,0.09872591701859997,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.0921,0.1053,0.09870128772567797,0.1/100
+4,flow_CD4_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0453,0.1516,0.09844859600957165,0.1/1
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0507,0.1456,0.09814942253966646,0.1/0.1
+3,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + age,0.0453,0.1493,0.09732289244484366,0.1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + age,0.0242,0.167,0.09558749314846876,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.0829,0.1064,0.09463093487483731,0.1/100
+3,flow_CD4_T_cells + flow_Conventional_DCs + age,0.0499,0.139,0.0944800200897762,100/0.1
+1,flow_CD4_T_cells,0.0978,0.0901,0.0939341914951671,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.0934,0.0923,0.09287199287199288,0.1/0.1
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + age,0.0265,0.1565,0.09149251100470614,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells,0.0366,0.1437,0.0901328291572194,0.1/0.1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0551,0.1238,0.08945552360186507,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_T_cells + age,0.1058,0.0717,0.08873064970625946,0.1/1
+2,sero_hai_H1N1_A_California_7_2009 + flow_T_cells,0.1323,0.0441,0.08819689429445528,100/10
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0286,0.145,0.0867997855802734,0.1/0.1
+3,flow_CD4_T_cells + flow_T_cells + age,0.069,0.1034,0.08618018983872644,0.1/1
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0075,0.1644,0.08590866395744447,0.1/0.1
+3,flow_CD4_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells,0.0636,0.1069,0.08525985111350964,0.1/0.1
+4,flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + age,0.0453,0.1212,0.08325159788574424,100/0.1
+3,sero_hai_H1N1_A_California_7_2009 + flow_T_cells + age,0.0829,0.0805,0.08168534388046583,1/100
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.0785,0.0844,0.08146742293083757,100/0.1
+1,sero_hai_H1N1_A_California_7_2009,0.1161,0.044,0.08008506484260244,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0641,0.0961,0.08007635080805814,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0824,0.0752,0.07880130197203368,0.1/0.1
+1,flow_T_cells,0.139,0.0146,0.07681514266880123,0.1/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0008,0.1493,0.0750577701797214,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0232,0.1246,0.0738719421646251,0.1/0.1
+2,sero_hai_H1N1_A_California_7_2009 + flow_Tfh__CXCR5plus_CD4_T_cells,0.0736,0.0724,0.07301836814031937,0.1/0.1
+6,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0293,0.1159,0.07264554825530437,0.1/0.1
+2,flow_CD4_T_cells + flow_T_cells,0.1192,0.0261,0.07262755921292506,100/100
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + age,0.0705,0.0705,0.07053588029197785,0.1/1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0486,0.0908,0.06972770143501852,0.1/0.1
+4,flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.0633,0.0752,0.06927749244822416,100/100
+2,flow_CD4_T_cells + flow_CD8_T_cells,0.0463,0.0901,0.06819416575514137,0.1/100
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0672,0.0687,0.06792469231493622,0.1/1000
+3,flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.0628,0.069,0.06592440738782204,100/0.1
+3,flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.0677,0.063,0.0653678336605166,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_T_cells + age,0.0512,0.0794,0.06529237626798604,100/100
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0744,0.0538,0.06411741411741412,0.1/0.1
+3,flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.0505,0.0752,0.06284248601321772,0.1/100
+3,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_T_cells,0.0741,0.0477,0.060893029185712114,0.1/10
+3,flow_CD8_T_cells + flow_T_cells + age,0.0414,0.0771,0.05927606781265318,1/10
+1,flow_Tfh__CXCR5plus_CD4_T_cells,0.0744,0.0403,0.057363192729046386,0.1/0.1
+1,flow_CD8_T_cells,0.0003,0.1098,0.05500674890918794,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0299,0.0792,0.05451645695548135,100/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0288,0.0773,0.05306357013674087,0.1/0.1
+2,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells,0.0296,0.0752,0.0524177755885073,0.1/0.1
+3,sero_hai_H1N1_A_California_7_2009 + flow_Th1_CXCR3plus_CD4_T_cells + age,0.061,0.0433,0.052171724122943644,0.1/1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0628,0.04,0.05138406967675262,0.1/100
+3,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.0296,0.0724,0.051010646132597356,0.1/1
+3,flow_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0342,0.0649,0.049574903233439827,0.1/1000
+5,flow_CD4_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0628,0.0358,0.04932027980808469,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0391,0.0582,0.048643094984558405,0.1/0.1
+2,flow_T_cells + age,0.0417,0.0553,0.04852296681564974,0.1/0.1
+4,flow_CD4_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0499,0.0471,0.04851379119671803,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.061,0.0278,0.04438560780024196,100/1
+4,flow_CD4_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0396,0.049,0.044303872352652846,0.1/10
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0703,0.0178,0.04404695502256478,100/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0394,0.0437,0.04154853057292082,0.1/10
+3,flow_CD4_T_cells + flow_CD8_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0044,0.0728,0.03858565078077274,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0296,0.0469,0.038252672399013865,0.1/0.1
+2,flow_CD8_T_cells + flow_T_cells,0.06,0.0146,0.0373042031578617,0.1/100
+3,flow_CD8_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0149,0.0595,0.03720194329950428,10/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells,0.0172,0.0542,0.03573360280677354,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0548,0.0152,0.03501162647504111,0.1/0.1
+6,flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0319,0.0358,0.03387626436406924,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0093,0.0561,0.03268198512100951,1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + age,0.0901,-0.0255,0.03228707131146156,100/100
+5,flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0564,0.0079,0.03212529066187603,100/0.1
+4,flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0512,0.0114,0.03133365206535939,100/1
+2,flow_Th1_CXCR3plus_CD4_T_cells + age,0.0227,0.0304,0.026522609449438718,0.1/0.1
+5,flow_CD4_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0391,0.0129,0.026035215059605307,0.1/1000
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells,0.0041,0.0475,0.025792785548883115,1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.027,0.0184,0.02270675929212515,0.1/10
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs,-0.0103,0.0553,0.02252554081822375,0.1/0.1
+2,flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.0003,0.0398,0.020016129772227338,0.1/10
+4,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age,0.0021,0.0355,0.018759432174066323,10/10
+4,sero_hai_H1N1_A_California_7_2009 + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0528,-0.0171,0.017846941017672726,1/100
+4,flow_CD8_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0378,-0.0073,0.015260382333553067,1000/100
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0373,-0.0073,0.015002982076152808,1000/100
+5,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,-0.0039,0.0325,0.014298391127659425,100/10
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,-0.0201,0.0486,0.014257825233434992,10/100
+3,flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0193,0.0023,0.01077821321723761,100/1
+3,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0023,0.0176,0.009976312415336808,0.1/10
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells,0.044,-0.0242,0.00990640868689649,0.1/10
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0582,-0.0418,0.008166904508367927,0.1/100
+5,flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0059,0.0054,0.005680553241528852,0.1/1
+3,flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells,-0.0075,0.0188,0.005648559307095893,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.0134,-0.0026,0.005379085866890746,0.1/100
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells,-0.01,0.0189,0.0044553666504886045,0.1/1
+4,flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,0.0644,-0.0563,0.004032443056833299,0.1/100
+2,flow_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0239,0.0246,0.00031981861250154203,0.1/100
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0093,0.0068,-0.0012560939390207676,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0371,0.034,-0.0015534564315052117,100/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0206,0.0154,-0.002603702603702602,100/0.1
+4,flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,-0.0118,0.0054,-0.0031997556387800287,0.1/100
+5,sero_hai_H1N1_A_California_7_2009 + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.035,-0.0418,-0.003416107074643661,0.1/0.1
+3,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0152,0.0058,-0.004685240051093711,100/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age,-0.0468,0.0373,-0.004755505975018174,1/1000
+3,flow_CD8_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0517,0.0415,-0.005137018551652699,1000/0.1
+5,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.0039,-0.0081,-0.005964273037443769,0.1/0.1
+5,flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.0394,0.0274,-0.005995059653596235,0.1/100
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.0252,0.0118,-0.006702668897790849,0.1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + age,-0.0054,-0.0111,-0.008237411895948482,100/10
+3,flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0069,-0.024,-0.008532601215528044,0.1/1
+3,sero_hai_H1N1_A_California_7_2009 + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0239,-0.0452,-0.010638767955841125,0.1/1000
+4,flow_CD4_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0111,-0.033,-0.010976213415237808,0.1/1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0281,0.0024,-0.012808801833192076,100/0.1
+3,flow_CD4_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0224,-0.0116,-0.017013046281338966,0.1/10
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,0.0015,-0.0362,-0.017332864893840505,0.1/0.1
+3,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + age,-0.0149,-0.0225,-0.018721643111887013,0.1/10
+5,flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + age,-0.0332,-0.0056,-0.01941657551413649,100/100
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,-0.0386,-0.0015,-0.02005548834817128,1/100
+4,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,-0.0481,0.0073,-0.020408387481558213,0.1/10
+4,flow_CD4_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.0456,0.0028,-0.021372793324012835,0.1/100
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells,-0.0103,-0.0356,-0.022971644922864437,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0227,-0.0235,-0.023051690124860857,1/0.1
+2,sero_hai_H1N1_A_California_7_2009 + flow_Th1_CXCR3plus_CD4_T_cells,-0.0404,-0.0058,-0.023113987748134095,10/10
+3,flow_Conventional_DCs + flow_T_cells + age,-0.0093,-0.0398,-0.024520634276731842,1/100
+3,flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,-0.044,-0.0114,-0.02773004846175578,10/10
+4,sero_hai_H1N1_A_California_7_2009 + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0275,-0.0293,-0.028405060112377187,0.1/10
+6,flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.0412,-0.0191,-0.03016050089220821,10/0.1
+4,flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells,-0.027,-0.0336,-0.03030525835403885,100/100
+4,flow_CD8_T_cells + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.027,-0.0351,-0.03105572739719082,100/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.027,-0.0368,-0.03190000507073678,0.1/10
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0288,-0.0368,-0.03280090597163768,0.1/0.1
+3,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs,-0.0154,-0.0505,-0.03295652929799271,0.1/10
+5,flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0206,-0.0484,-0.03449863693766133,1/0.1
+4,flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,0.0015,-0.0705,-0.034499844255941825,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_T_cells + age,-0.0103,-0.0589,-0.03460391509171997,0.1/1000
+3,flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age,-0.0118,-0.0593,-0.035563733124708743,10/100
+5,flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.0466,-0.0266,-0.036615548810670764,10/100
+3,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs,0.0028,-0.0788,-0.03798392334977701,0.1/10
+4,flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + age,-0.0353,-0.0417,-0.0384574335793848,10/1000
+7,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.026,-0.0516,-0.03879608635706197,10/0.1
+4,flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.0463,-0.0321,-0.039207298963396524,1/10
+4,flow_CD4_T_cells + flow_CD8_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells,-0.0054,-0.0771,-0.04125804979463517,0.1/100
+4,flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0268,-0.0614,-0.04406023552365017,0.1/10
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells,-0.0754,-0.0163,-0.04587048855341539,0.1/0.1
+2,flow_CD4_T_cells + flow_Conventional_DCs,-0.0208,-0.0726,-0.046728650387186974,10/0.1
+4,flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0474,-0.0467,-0.04703917264892875,10/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.0347,-0.06,-0.04739327910059618,10/10
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + age,-0.0409,-0.0542,-0.047574014647185386,1/0.1
+4,flow_CD8_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.0486,-0.0593,-0.053967851528827146,100/100
+3,flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.052,-0.0568,-0.05442144100680686,0.1/10
+3,sero_hai_H1N1_A_California_7_2009 + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0082,-0.1021,-0.05515029905273809,1000/0.1
+3,flow_CD4_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells,-0.034,-0.0784,-0.05620042449310743,0.1/10
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0453,-0.07,-0.05764184178818326,1/0.1
+3,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells,-0.0788,-0.0377,-0.058237774091432624,0.1/1000
+3,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_T_cells,-0.0412,-0.0786,-0.059897836727105025,0.1/100
+5,flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.0409,-0.0805,-0.060707222902344864,1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.0716,-0.0512,-0.061388391876196755,0.1/100
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.0221,-0.1008,-0.06144344558978706,10/100
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.0466,-0.0777,-0.06213149627783775,1/0.1
+4,flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + age,-0.0273,-0.0998,-0.06354840501181966,10/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.0474,-0.0809,-0.06411234338063608,1/10
+3,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs,-0.0788,-0.0495,-0.06414771780625439,0.1/0.1
+2,flow_CD8_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.06,-0.0715,-0.06572821816724256,10/0.1
+2,flow_Conventional_DCs + age,-0.017,-0.1158,-0.06637413344730418,1/1
+5,flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.0041,-0.1291,-0.06659953977027148,100/0.1
+3,flow_CD8_T_cells + flow_Conventional_DCs + age,-0.0358,-0.0989,-0.06732646610695392,0.1/10
+2,flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0921,-0.0447,-0.06840110010841718,0.1/0.1
+6,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.0589,-0.0837,-0.0713109786280518,1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.0505,-0.0994,-0.07494379933404326,0.1/100
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.051,-0.1004,-0.07567024274341348,0.1/0.1
+3,flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0551,-0.0985,-0.07679135849867558,0.1/10
+3,flow_CD8_T_cells + flow_Conventional_DCs + flow_T_cells,-0.0239,-0.1306,-0.07725991872333338,10/100
+3,flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.086,-0.0788,-0.08238546775132141,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD4_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells,-0.0476,-0.1229,-0.08525417671759136,0.1/1
+4,flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells + age,-0.0667,-0.1039,-0.08530331457160725,0.1/0.1
+2,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs,-0.0577,-0.121,-0.08933539543295642,1/0.1
+4,flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0625,-0.1161,-0.08934167348801496,0.1/1
+1,flow_Th1_CXCR3plus_CD4_T_cells,-0.0996,-0.0795,-0.08958180909400423,0.1/0.1
+3,flow_CD8_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.053,-0.1265,-0.08973924339777999,100/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells,-0.0759,-0.1047,-0.09031175372638789,0.1/0.1
+5,sero_hai_H1N1_A_California_7_2009 + flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0903,-0.1111,-0.10070845436699097,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.1115,-0.0936,-0.10253766229375987,1/0.1
+2,flow_Conventional_DCs + flow_T_cells,-0.0641,-0.1432,-0.10362231703695118,10/100
+5,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_T_cells + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0873,-0.1259,-0.10657493462371512,1/10
+3,flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells,-0.0546,-0.161,-0.10777223216247608,0.1/1
+2,flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells,-0.0628,-0.1732,-0.11798819725648996,0.1/10
+2,flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.121,-0.1338,-0.12737461395997982,0.1/0.1
+4,flow_CD8_T_cells + flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0723,-0.1829,-0.12762815079888254,0.1/0.1
+4,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.094,-0.1647,-0.1293395244614757,0.1/100
+3,sero_hai_H1N1_A_California_7_2009 + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells,-0.0968,-0.172,-0.13441376246254297,0.1/0.1
+3,flow_Conventional_DCs + flow_Tfh__CXCR5plus_CD4_T_cells + flow_Th1_CXCR3plus_CD4_T_cells,-0.0767,-0.2274,-0.15204869839016183,1000/0.1
+3,flow_CD8_T_cells + flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells,-0.0595,-0.2531,-0.1562775721312307,0.1/0.1
+2,flow_Conventional_DCs + flow_Th1_CXCR3plus_CD4_T_cells,-0.1179,-0.2205,-0.16916979965760456,0.1/1
+2,flow_CD8_T_cells + flow_Conventional_DCs,-0.0546,-0.2976,-0.17606491508930536,0.1/100
+1,flow_Conventional_DCs,-0.0628,-0.2976,-0.18018331920770947,0.1/0.1

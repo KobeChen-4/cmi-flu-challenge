@@ -1,0 +1,8 @@
+column,raw_names,n_present,people_with_>1_definition_at_baseline,cells_diff_rounding(<1e-4),cells_diff_real(>=1e-4),max_rel_diff,studies
+flow_CD4_T_cells,['CD4_T_cells'],81,81,26,1,0.913,"{'SDY301': 40, 'SDY296': 36, 'SDY416': 5}"
+flow_CD8_T_cells,['CD8_T_cells'],81,17,13,17,0.588,"{'SDY301': 40, 'SDY296': 36, 'SDY416': 5}"
+flow_Classical_monocytes,['Classical_monocytes'],81,0,0,0,0.0,"{'SDY301': 40, 'SDY296': 36, 'SDY416': 5}"
+flow_Conventional_DCs,['Conventional_DCs'],76,18,6,28,0.887,"{'SDY301': 40, 'SDY296': 36}"
+flow_T_cells,['T_cells'],81,1,0,0,0.0,"{'SDY301': 40, 'SDY296': 36, 'SDY416': 5}"
+flow_Tfh__CXCR5plus_CD4_T_cells,['Tfh_(CXCR5plus_CD4_T_cells)'],81,5,2,24,0.96,"{'SDY301': 40, 'SDY296': 36, 'SDY416': 5}"
+flow_Th1_CXCR3plus_CD4_T_cells,['Th1_CXCR3plus_CD4_T_cells'],81,2,9,13,0.986,"{'SDY301': 40, 'SDY296': 36, 'SDY416': 5}"

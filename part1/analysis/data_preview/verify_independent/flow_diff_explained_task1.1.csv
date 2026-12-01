@@ -1,0 +1,15 @@
+column,raw_names,n_present,people_with_>1_definition_at_baseline,cells_diff_rounding(<1e-4),cells_diff_real(>=1e-4),max_rel_diff,studies
+flow_B_cells,['B_cells'],57,0,11,0,0.0,"{'SDY180': 24, 'SDY519': 17, 'SDY515': 16}"
+flow_CD4_T_cells,['CD4_T_cells'],57,3,6,3,0.953,"{'SDY180': 24, 'SDY519': 17, 'SDY515': 16}"
+flow_CD4_Tcm__central_memory,['CD4_Tcm_(central_memory)'],24,4,4,4,0.156,{'SDY180': 24}
+flow_CD4_Tem__effector_memory,['CD4_Tem_(effector_memory)'],24,2,0,2,0.053,{'SDY180': 24}
+flow_CD8_T_cells,['CD8_T_cells'],57,8,1,8,0.965,"{'SDY180': 24, 'SDY519': 17, 'SDY515': 16}"
+flow_CD8_Tcm__central_memory,['CD8_Tcm_(central_memory)'],18,0,6,0,0.0,{'SDY180': 18}
+flow_CD8_Tem__effector_memory,['CD8_Tem_(effector_memory)'],18,0,4,0,0.0,{'SDY180': 18}
+flow_Classical_monocytes,['Classical_monocytes'],33,0,0,0,0.0,"{'SDY519': 17, 'SDY515': 16}"
+flow_Memory_class_switched_B_cells,['Memory_class_switched_B_cells'],24,0,13,0,0.0,{'SDY180': 24}
+flow_Naive_B_cells,['Naive_B_cells'],57,0,5,0,0.0,"{'SDY180': 24, 'SDY519': 17, 'SDY515': 16}"
+flow_Neutrophils,['Neutrophils'],12,0,5,0,0.0,{'SDY180': 12}
+flow_T_cells,['T_cells'],57,0,0,0,0.0,"{'SDY180': 24, 'SDY519': 17, 'SDY515': 16}"
+flow_Tfh__CXCR5plus_CD4_T_cells,['Tfh_(CXCR5plus_CD4_T_cells)'],24,0,12,0,0.0,{'SDY180': 24}
+flow_Th1_CXCR3plus_CD4_T_cells,['Th1_CXCR3plus_CD4_T_cells'],24,1,14,1,0.969,{'SDY180': 24}

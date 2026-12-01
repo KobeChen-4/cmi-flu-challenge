@@ -1,0 +1,4 @@
+held_out,picked,p,alpha,on_held_out,fixed_baseline
+SDY56,cyto_MIP1B + cyto_IFNG + cyto_TNFA + cyto_IL10 + cyto_VEGFA + cyto_IL1B + cyto_IL8 + cyto_IL15 + age,9,0.1,0.0985,0.4261
+SDY180,cyto_GMCSF + cyto_IFNG + cyto_IL10 + cyto_VEGFA + cyto_MIP1A + cyto_IL6 + cyto_IL8 + cyto_IL15 + age + sex,10,0.1,0.5955,0.676
+SDY519,cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IL12p70 + cyto_VEGFA + cyto_IL6 + cyto_IL15 + sex,8,1.0,0.3407,0.5956

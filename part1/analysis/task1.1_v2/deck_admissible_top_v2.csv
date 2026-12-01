@@ -1,0 +1,301 @@
+features,p,LOSO_3,worst_fold
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,10,0.6703,0.4947
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL15 + age + sex,7,0.6669,0.5129
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + cyto_IL15 + age + sex,9,0.6644,0.5206
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_IL15 + age + sex,8,0.6635,0.4856
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,9,0.6632,0.4451
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + cyto_IL15 + age + sex,9,0.6624,0.4457
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_IL1B + age + sex,7,0.6622,0.4462
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_VEGFA + cyto_IL15 + age + sex,8,0.6614,0.4937
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_IL1B + cyto_IL15 + age + sex,7,0.6592,0.4212
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_IL15 + age + sex,9,0.6555,0.471
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,11,0.6528,0.4837
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,11,0.6523,0.4861
+cyto_IP10 + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,9,0.6523,0.4431
+cyto_IP10 + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_IL1B + age + sex,7,0.6514,0.4377
+cyto_IP10 + cyto_MCP1 + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,9,0.6507,0.4419
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + age + sex,8,0.6501,0.4867
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IL12p70 + cyto_MIP1A + age + sex,7,0.65,0.4863
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,9,0.6497,0.5003
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,10,0.6492,0.4886
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + age + sex,7,0.6486,0.4319
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL1B + cyto_IL15 + age + sex,8,0.6469,0.4273
+cyto_IP10 + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,10,0.6463,0.4707
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_MIP1A + age + sex,6,0.6461,0.4924
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + age + sex,7,0.6461,0.4897
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,12,0.6455,0.4615
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,10,0.6454,0.474
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,10,0.6453,0.4598
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,11,0.6452,0.481
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,10,0.6446,0.4942
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL1B + age + sex,7,0.6442,0.4472
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + age + sex,7,0.6439,0.4617
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_IL6 + cyto_IL15 + age + sex,7,0.6438,0.4426
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_IL15 + age + sex,6,0.6419,0.4369
+cyto_IP10 + cyto_TNFA + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,8,0.6418,0.4508
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + age + sex,9,0.6415,0.4864
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_IL1B + age + sex,8,0.6414,0.4348
+cyto_IP10 + cyto_MIP1B + cyto_IL4 + cyto_IL12p70 + cyto_MIP1A + cyto_IL15 + age + sex,8,0.6412,0.4305
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_IL15 + age + sex,7,0.6412,0.4201
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + cyto_IL15 + age + sex,8,0.6411,0.5051
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + age + sex,8,0.6406,0.4835
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,10,0.6404,0.4301
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + age + sex,8,0.6401,0.4883
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_IL1B + age + sex,6,0.64,0.4291
+cyto_IP10 + cyto_MCP1 + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,10,0.6399,0.4375
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_IL1B + age + sex,7,0.6399,0.4313
+cyto_IP10 + cyto_MCP1 + cyto_IL12p70 + cyto_VEGFA + cyto_IL6 + cyto_IL15 + age + sex,8,0.6395,0.4182
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + cyto_IL15 + age + sex,7,0.6393,0.5175
+cyto_IP10 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,6,0.6393,0.4541
+cyto_IP10 + cyto_MCP1 + cyto_IL12p70 + cyto_VEGFA + cyto_IL15 + age + sex,7,0.6392,0.4239
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + age + sex,7,0.6392,0.4915
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + age + sex,9,0.6384,0.4235
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,8,0.6383,0.4462
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,11,0.6381,0.4392
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_IL13 + age + sex,6,0.6379,0.4563
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,9,0.6378,0.4369
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,10,0.6376,0.4455
+cyto_IP10 + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,8,0.6375,0.4382
+cyto_IP10 + cyto_MCP1 + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,8,0.6374,0.4431
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,8,0.6372,0.4501
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_IL6 + cyto_IL15 + age + sex,8,0.6371,0.4175
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,8,0.637,0.4062
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_MIP1A + cyto_IL15 + age + sex,11,0.6369,0.4756
+cyto_IP10 + cyto_MCP1 + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + age + sex,7,0.6368,0.4467
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + age + sex,8,0.6367,0.4298
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + age + sex,8,0.6364,0.4083
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,9,0.6363,0.4952
+cyto_IP10 + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,7,0.636,0.4441
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,11,0.6358,0.4167
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,11,0.6358,0.4809
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + age + sex,8,0.6357,0.4508
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + age + sex,6,0.6356,0.4583
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL15 + age + sex,9,0.6354,0.4737
+cyto_IP10 + cyto_MCP1 + cyto_IL12p70 + cyto_VEGFA + cyto_IL1B + cyto_IL15 + age + sex,8,0.6354,0.4091
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + age + sex,9,0.6353,0.4855
+cyto_IP10 + cyto_MIP1B + cyto_TNFA + cyto_IL12p70 + cyto_MIP1A + cyto_IL15 + age + sex,8,0.6353,0.4435
+cyto_IP10 + cyto_IFNG + cyto_IL12p70 + cyto_IL1B + age + sex,6,0.6352,0.4296
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_IL1B + age + sex,6,0.6352,0.4386
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_VEGFA + cyto_IL1B + age + sex,7,0.6349,0.4189
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,10,0.6348,0.4787
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,11,0.6348,0.4272
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + age + sex,8,0.6346,0.492
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,11,0.6346,0.4388
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,11,0.6346,0.4765
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + age + sex,8,0.6345,0.4418
+cyto_IP10 + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + age + sex,6,0.6344,0.3862
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,10,0.6343,0.438
+cyto_IP10 + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + cyto_IL15 + age + sex,9,0.6342,0.392
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,10,0.6341,0.4494
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + age + sex,7,0.6341,0.4965
+cyto_IP10 + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + age + sex,8,0.6339,0.4123
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_IL15 + age + sex,8,0.6339,0.4126
+cyto_IP10 + cyto_MCP1 + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL15 + age + sex,8,0.6339,0.4939
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + age + sex,7,0.6337,0.4501
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_IL15 + age + sex,7,0.6337,0.4813
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + cyto_IL8 + cyto_IL15 + age + sex,9,0.6336,0.5059
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL4 + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + cyto_IL15 + age + sex,10,0.6336,0.3691
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + age + sex,9,0.6335,0.4896
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_IL1B + age + sex,9,0.6335,0.4243
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + age + sex,8,0.6334,0.4469
+cyto_IP10 + cyto_MCP1 + cyto_IL12p70 + cyto_IL1B + age + sex,6,0.6334,0.406
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + age + sex,9,0.6333,0.4423
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,9,0.6332,0.452
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL4 + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,10,0.633,0.4226
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + age + sex,9,0.6329,0.4307
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_TNFA + cyto_IL12p70 + cyto_MIP1A + age + sex,9,0.6326,0.4372
+cyto_IP10 + cyto_IL12p70 + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,7,0.6326,0.4176
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_VEGFA + cyto_IL1B + age + sex,8,0.6325,0.4153
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_VEGFA + cyto_IL1B + age + sex,7,0.6324,0.4142
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_IL1B + cyto_IL15 + age + sex,10,0.6322,0.4152
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + cyto_IL15 + age + sex,9,0.6322,0.443
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_TNFA + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,10,0.6321,0.438
+cyto_IP10 + cyto_IFNG + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,9,0.632,0.4216
+cyto_GMCSF + cyto_IL12p70 + cyto_MIP1A + cyto_IL15 + age + sex,6,0.632,0.3666
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_TNFA + cyto_IL12p70 + cyto_MIP1A + cyto_IL15 + age + sex,9,0.6318,0.4446
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IL12p70 + cyto_IL1B + age + sex,7,0.6318,0.4106
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_VEGFA + cyto_IL15 + age + sex,7,0.6317,0.5038
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,10,0.6317,0.4297
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_MIP1A + cyto_IL15 + age + sex,10,0.6317,0.4727
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_IL6 + cyto_IL15 + age + sex,8,0.6317,0.4298
+cyto_IP10 + cyto_MIP1B + cyto_IL4 + cyto_IL12p70 + cyto_IL13 + cyto_IL6 + cyto_IL15 + age + sex,9,0.6317,0.3645
+cyto_IP10 + cyto_MCP1 + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + age + sex,7,0.6315,0.4178
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,9,0.6315,0.4111
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,9,0.6315,0.3964
+cyto_IP10 + cyto_MCP1 + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + age + sex,8,0.6314,0.4395
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL6 + age + sex,9,0.6314,0.4609
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_IL1B + age + sex,8,0.6314,0.4242
+cyto_IP10 + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + age + sex,7,0.6313,0.3797
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_IL15 + age + sex,10,0.6311,0.4836
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_IL10 + cyto_MIP1A + cyto_IL1B + age + sex,10,0.6309,0.4485
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IL12p70 + cyto_IL13 + age + sex,7,0.6309,0.455
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL6 + cyto_IL1B + age + sex,10,0.6308,0.4246
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + age + sex,7,0.6304,0.4929
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_IL15 + age + sex,9,0.6303,0.4487
+cyto_IP10 + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + age + sex,8,0.6302,0.4412
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,9,0.6301,0.4503
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_TNFA + cyto_IL12p70 + cyto_IL15 + age + sex,8,0.6299,0.3986
+cyto_IP10 + cyto_IL12p70 + cyto_IL1B + age + sex,5,0.6298,0.4246
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,10,0.6296,0.4253
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL10 + cyto_IL8 + cyto_IL15 + age + sex,9,0.6295,0.5181
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,9,0.6295,0.4503
+cyto_IP10 + cyto_MCP1 + cyto_IL12p70 + cyto_MIP1A + age + sex,6,0.6295,0.44
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL4 + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,11,0.6294,0.4107
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_IL1B + cyto_IL15 + age + sex,7,0.6293,0.4401
+cyto_IP10 + cyto_MIP1A + age + sex,4,0.6293,0.4771
+cyto_IP10 + cyto_MIP1B + cyto_IL13 + cyto_IL15 + age + sex,6,0.6292,0.4462
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,9,0.6292,0.4264
+cyto_IP10 + cyto_IL12p70 + cyto_IL1B + cyto_IL15 + age + sex,6,0.629,0.4141
+cyto_IP10 + cyto_MIP1B + cyto_TNFA + cyto_IL12p70 + cyto_IL1B + age + sex,7,0.6289,0.3687
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,10,0.6288,0.4778
+cyto_IP10 + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,8,0.6287,0.4096
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,11,0.6286,0.4099
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + age + sex,7,0.6285,0.4301
+cyto_IP10 + cyto_MIP1A + cyto_IL6 + age + sex,5,0.6283,0.4498
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + cyto_IL15 + age + sex,8,0.6283,0.5165
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,8,0.6282,0.4051
+cyto_IP10 + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + age + sex,7,0.6281,0.4412
+cyto_IP10 + cyto_MIP1B + cyto_IL4 + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,10,0.628,0.3859
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + age + sex,9,0.628,0.4243
+cyto_IP10 + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + cyto_IL15 + age + sex,7,0.628,0.3938
+cyto_IP10 + cyto_MIP1B + cyto_TNFA + cyto_IL12p70 + cyto_IL1B + cyto_IL15 + age + sex,8,0.6278,0.3665
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + age + sex,10,0.6278,0.4259
+cyto_IP10 + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,9,0.6278,0.3925
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,10,0.6277,0.4477
+cyto_IP10 + cyto_IL12p70 + cyto_VEGFA + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,8,0.6276,0.3923
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + age + sex,8,0.6276,0.4272
+cyto_IP10 + cyto_MCP1 + cyto_TNFA + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,10,0.6276,0.361
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,10,0.6275,0.4371
+cyto_IP10 + cyto_MIP1B + cyto_IL4 + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + cyto_IL15 + age + sex,9,0.6274,0.3554
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,10,0.6272,0.4199
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IL12p70 + cyto_VEGFA + cyto_IL1B + age + sex,8,0.6272,0.4256
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_IL1B + cyto_IL15 + age + sex,10,0.6271,0.4348
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_IL10 + cyto_MIP1A + cyto_IL8 + cyto_IL15 + age + sex,10,0.627,0.5174
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,11,0.627,0.429
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,9,0.6269,0.4352
+cyto_IP10 + cyto_IL12p70 + cyto_VEGFA + cyto_IL1B + age + sex,6,0.6267,0.4127
+cyto_IP10 + cyto_MCP1 + cyto_TNFA + cyto_IL12p70 + cyto_IL1B + age + sex,7,0.6267,0.3543
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + cyto_IL15 + age + sex,10,0.6266,0.4266
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,8,0.6266,0.4426
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + age + sex,8,0.6266,0.4849
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL1B + cyto_IL15 + age + sex,9,0.6266,0.4446
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,11,0.6265,0.4276
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_TNFA + cyto_IL12p70 + cyto_MIP1A + age + sex,8,0.6265,0.4291
+cyto_IP10 + cyto_IL10 + cyto_IL1B + age + sex,5,0.6262,0.4029
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + cyto_IL15 + age + sex,8,0.6261,0.3893
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL6 + age + sex,10,0.6261,0.4528
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_TNFA + cyto_IL12p70 + cyto_IL13 + age + sex,8,0.6261,0.4135
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_IL1B + cyto_IL15 + age + sex,9,0.626,0.4343
+cyto_IP10 + cyto_MIP1B + cyto_TNFA + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL15 + age + sex,9,0.626,0.4508
+cyto_IP10 + cyto_MIP1B + cyto_IL4 + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,10,0.626,0.3675
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,11,0.6259,0.4335
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_IL1B + age + sex,9,0.6258,0.3838
+cyto_IP10 + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + cyto_IL15 + age + sex,8,0.6258,0.389
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_VEGFA + cyto_IL6 + cyto_IL15 + age + sex,9,0.6257,0.4563
+cyto_IP10 + cyto_MCP1 + cyto_IL4 + cyto_TNFA + cyto_IL12p70 + cyto_IL13 + age + sex,8,0.6257,0.3879
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + age + sex,8,0.6257,0.4245
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL4 + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL15 + age + sex,10,0.6256,0.3882
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,11,0.6256,0.4257
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + age + sex,8,0.6255,0.4398
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_VEGFA + cyto_IL1B + age + sex,8,0.6255,0.4017
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL6 + cyto_IL15 + age + sex,8,0.6255,0.4476
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_TNFA + cyto_IL12p70 + cyto_IL1B + age + sex,8,0.6254,0.3579
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + age + sex,9,0.6254,0.4416
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL4 + cyto_TNFA + cyto_IL12p70 + cyto_IL10 + cyto_IL15 + age + sex,10,0.6253,0.4047
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL15 + age + sex,9,0.6253,0.489
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL4 + cyto_IL12p70 + cyto_IL13 + cyto_IL15 + age + sex,9,0.6252,0.3708
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + cyto_IL15 + age + sex,10,0.6252,0.4423
+cyto_IP10 + cyto_IFNG + cyto_IL12p70 + cyto_IL1B + cyto_IL15 + age + sex,7,0.6252,0.4123
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + age + sex,9,0.6252,0.4042
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL8 + cyto_IL15 + age + sex,9,0.6251,0.4902
+cyto_IP10 + cyto_MIP1B + cyto_IL4 + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,9,0.6251,0.4139
+cyto_IP10 + cyto_IFNG + cyto_IL12p70 + cyto_VEGFA + cyto_IL1B + age + sex,7,0.6251,0.4127
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL4 + cyto_IL12p70 + cyto_MIP1A + cyto_IL15 + age + sex,9,0.625,0.4232
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + cyto_IL15 + age + sex,9,0.625,0.3867
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_TNFA + cyto_IL12p70 + cyto_IL13 + cyto_IL15 + age + sex,9,0.625,0.3848
+cyto_IP10 + cyto_IL4 + cyto_IL12p70 + cyto_IL13 + cyto_IL10 + cyto_MIP1A + cyto_IL15 + age + sex,9,0.625,0.3949
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + age + sex,9,0.625,0.4425
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_IL1B + cyto_IL15 + age + sex,8,0.625,0.4115
+cyto_IP10 + cyto_MCP1 + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + age + sex,8,0.6249,0.4189
+cyto_IP10 + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,11,0.6249,0.4042
+cyto_IP10 + cyto_MIP1B + cyto_TNFA + cyto_IL12p70 + cyto_IL13 + cyto_IL15 + age + sex,8,0.6248,0.3808
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,10,0.6248,0.423
+cyto_IP10 + cyto_MIP1B + cyto_IL4 + cyto_IL12p70 + cyto_IL13 + cyto_IL10 + cyto_MIP1A + cyto_IL15 + age + sex,10,0.6248,0.4226
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,10,0.6248,0.44
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_IL10 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,10,0.6248,0.445
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + sex,9,0.6247,0.6005
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + age + sex,8,0.6246,0.4448
+cyto_IP10 + cyto_MCP1 + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_IL15 + age + sex,8,0.6245,0.3958
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,10,0.6242,0.4154
+cyto_IP10 + cyto_MCP1 + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,9,0.6242,0.4166
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + sex,8,0.624,0.6005
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + cyto_IL15 + age + sex,8,0.6239,0.3951
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + age + sex,5,0.6239,0.455
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,11,0.6239,0.4108
+cyto_IP10 + cyto_TNFA + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + age + sex,8,0.6238,0.3862
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL1B + sex,7,0.6238,0.5785
+cyto_IP10 + cyto_IL10 + cyto_MIP1A + cyto_IL6 + cyto_IL1B + age + sex,7,0.6237,0.4029
+cyto_IP10 + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_IL1B + age + sex,8,0.6237,0.3777
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,10,0.6237,0.4159
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,9,0.6237,0.4463
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + age + sex,8,0.6236,0.4528
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL1B + age + sex,8,0.6236,0.4443
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IL12p70 + cyto_VEGFA + cyto_IL6 + cyto_IL1B + age + sex,9,0.6235,0.3974
+cyto_IP10 + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,11,0.6235,0.3981
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_MIP1A + cyto_IL15 + age + sex,10,0.6234,0.4825
+cyto_IP10 + cyto_MIP1B + cyto_TNFA + cyto_IL12p70 + cyto_VEGFA + cyto_IL15 + age + sex,8,0.6234,0.3959
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,10,0.6234,0.4381
+cyto_IP10 + cyto_TNFA + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_MIP1A + cyto_IL15 + age + sex,9,0.6233,0.3814
+cyto_IP10 + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + age + sex,6,0.6232,0.4211
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_TNFA + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL15 + age + sex,10,0.6232,0.3895
+cyto_IP10 + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + age + sex,7,0.623,0.4368
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,12,0.623,0.4395
+cyto_IP10 + cyto_MIP1B + cyto_IL4 + cyto_IL12p70 + cyto_IL15 + age + sex,7,0.6229,0.3946
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_IL10 + cyto_MIP1A + cyto_IL1B + age + sex,11,0.6228,0.444
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_MIP1A + age + sex,8,0.6228,0.4562
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + age + sex,7,0.6228,0.443
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_IL6 + cyto_IL15 + age + sex,11,0.6228,0.4022
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_VEGFA + cyto_IL1B + age + sex,9,0.6228,0.4099
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,9,0.6228,0.3892
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL4 + cyto_TNFA + cyto_IL12p70 + cyto_IL13 + age + sex,9,0.6227,0.3741
+cyto_IP10 + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,8,0.6227,0.4425
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_MIP1A + cyto_IL15 + age + sex,10,0.6227,0.467
+cyto_IP10 + cyto_MIP1B + cyto_IL13 + cyto_MIP1A + cyto_IL15 + age + sex,7,0.6226,0.4493
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_IL15 + age + sex,9,0.6226,0.4644
+cyto_IP10 + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age + sex,10,0.6225,0.3806
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL10 + cyto_MIP1A + cyto_IL8 + cyto_IL15 + age + sex,10,0.6225,0.5112
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_VEGFA + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,9,0.6225,0.3941
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_IL13 + cyto_VEGFA + cyto_MIP1A + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,11,0.6225,0.4159
+cyto_MCP1 + cyto_TNFA + cyto_IL12p70 + cyto_IL10 + cyto_MIP1A + cyto_IL1B + cyto_IL15 + age,8,0.6224,0.2655
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_VEGFA + cyto_IL6 + cyto_IL15 + age + sex,8,0.6223,0.4183
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL4 + cyto_TNFA + cyto_IL12p70 + cyto_IL10 + cyto_IL1B + cyto_IL15 + age + sex,11,0.6223,0.3747
+cyto_IP10 + cyto_GMCSF + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,9,0.6222,0.4512
+cyto_IP10 + cyto_MIP1B + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL15 + age + sex,8,0.6222,0.4981
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_TNFA + cyto_IL12p70 + cyto_MIP1A + age + sex,8,0.6221,0.426
+cyto_IP10 + cyto_IFNG + cyto_IL4 + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,10,0.6221,0.3714
+cyto_MCP1 + cyto_MIP1B + cyto_TNFA + cyto_IL12p70 + cyto_IL13 + cyto_IL10 + cyto_MIP1A + cyto_IL15 + age + sex,10,0.622,0.3039
+cyto_IP10 + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + cyto_IL1B + sex,8,0.622,0.5559
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,12,0.622,0.3961
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_VEGFA + cyto_IL1B + age + sex,8,0.6219,0.4259
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + age + sex,8,0.6219,0.4575
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,12,0.6218,0.4161
+cyto_IP10 + cyto_MIP1B + cyto_IL4 + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + age + sex,8,0.6218,0.3841
+cyto_IP10 + cyto_IFNG + cyto_IL4 + cyto_IL12p70 + cyto_IL13 + cyto_IL15 + age + sex,8,0.6217,0.3748
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_MIP1B + cyto_IFNG + cyto_IL12p70 + cyto_VEGFA + cyto_MIP1A + age + sex,10,0.6216,0.4807
+cyto_MIP1A + cyto_IL15 + age + sex,4,0.6216,0.324
+cyto_IP10 + cyto_MIP1B + cyto_TNFA + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,9,0.6215,0.3973
+cyto_IP10 + cyto_MIP1B + cyto_IL4 + cyto_IL12p70 + cyto_IL10 + cyto_MIP1A + cyto_IL15 + age + sex,9,0.6215,0.4101
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_TNFA + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL15 + age + sex,10,0.6215,0.3757
+cyto_IP10 + cyto_MCP1 + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + age + sex,8,0.6215,0.3717
+cyto_IP10 + cyto_MCP1 + cyto_IL12p70 + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,8,0.6214,0.4854
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL6 + cyto_IL1B + cyto_IL15 + age + sex,11,0.6213,0.4292
+cyto_IP10 + cyto_MCP1 + cyto_MIP1B + cyto_IL4 + cyto_TNFA + cyto_IL12p70 + cyto_IL15 + age + sex,9,0.6213,0.4021
+cyto_IP10 + cyto_TNFA + cyto_IL12p70 + cyto_MIP1A + cyto_IL1B + age + sex,7,0.6213,0.3907
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_IL1B + age + sex,8,0.6213,0.4318
+cyto_IP10 + cyto_GMCSF + cyto_IFNG + cyto_IL12p70 + cyto_IL13 + cyto_MIP1A + cyto_IL15 + age + sex,9,0.6211,0.4624
+cyto_IP10 + cyto_MIP1B + cyto_IL4 + cyto_IL12p70 + cyto_IL6 + cyto_IL15 + age + sex,8,0.6211,0.3868
+cyto_IP10 + cyto_MCP1 + cyto_GMCSF + cyto_TNFA + cyto_IL12p70 + cyto_IL13 + cyto_IL10 + cyto_VEGFA + cyto_MIP1A + cyto_IL6 + cyto_IL15 + age + sex,13,0.6211,0.4149
+cyto_IP10 + cyto_MIP1B + cyto_IL4 + cyto_TNFA + cyto_IL12p70 + cyto_IL13 + cyto_IL10 + cyto_MIP1A + cyto_IL15 + age + sex,11,0.621,0.3953
+cyto_IP10 + cyto_MCP1 + cyto_IL4 + cyto_IL12p70 + cyto_IL13 + cyto_IL15 + age + sex,8,0.621,0.3694
+cyto_IP10 + cyto_GMCSF + cyto_MIP1B + cyto_IL12p70 + cyto_IL8 + cyto_IL15 + age + sex,8,0.621,0.5119
+cyto_IP10 + cyto_TNFA + cyto_IL12p70 + cyto_IL13 + cyto_IL1B + cyto_IL15 + age + sex,8,0.621,0.357

@@ -108,6 +108,19 @@
   </tbody>
 </table>
 
+<h2>Beyond the baseline: what else was tried</h2>
+<p>The clearest result of the project is also a negative one: the most useful predictor is the subject's own pre-vaccination value of the same measurement. Before reaching that conclusion, the following were tried, each validated leave-one-study-out.</p>
+<table>
+  <thead><tr><th>Direction</th><th>What was done</th><th>What happened</th></tr></thead>
+  <tbody>
+    <tr><td><b>Outside data</b></td><td>Found a published 203-person cohort (Berber &amp; Ross 2026, <em>PLOS ONE</em>) that measured the vaccine strain missing from every public training study. Linked its participant IDs to the public data: 96 people, day-0 titres identical for all four strains checked. Also built an antibody-landscape model from 352 HA protein sequences.</td><td>The landscape model recovers held-out titres at the ~2-fold assay noise floor (Spearman 0.645, 11,097 held-out measurements), and it grew the Task 3.1 training set from 903 to 3,711 people. Neither the cohort nor the landscape improved prediction on the test donors.</td></tr>
+    <tr><td><b>Imputation</b></td><td>Four families: fold-aware kNN / MICE / median-rank (Part 1); multilevel multiple imputation for systematically missing strains; six target-side imputers for the missing strain; HA-sequence-distance landscape imputation. A 14-paper review of block-wise missing data guided the choice.</td><td>Imputation quality was not the bottleneck. In Part 1 the imputer that best restored the spread (MICE) ranked people worst; leaving the column out beat every imputer. A variable that no training study ever measured cannot be recovered by any of these methods.</td></tr>
+    <tr><td><b>Models</b></td><td>Ridge, elastic net, random forest, gradient boosting; six model families plus an ensemble in Part 1; LASSO and nested forward selection; an exhaustive search over all 131,071 subsets of 17 predictors, with a permutation null.</td><td>Ridge on a few baseline summaries won; each step toward flexibility cost score on held-out studies.</td></tr>
+    <tr><td><b>Early-response data</b></td><td>Checked whether day-1 and day-7 cytokines, flow cytometry and RNA-seq could be used.</td><td>For Task 3.1 the training labels and the day-1 assays share no people, and day 7 overlaps in about 27 people from one study, so nothing could be validated.</td></tr>
+    <tr><td><b>My mentor's code</b></td><td>Read his Part 1 pipeline and re-ran his Task 2.2 recipe on our yardstick.</td><td>Adopted his idea of a relational target (it tripled the training set); his recipe scored 0.479 against our 0.615 because its features and target covered different strain sets. His highest public scores came from hill-climbing on the public leaderboard, which did not carry over to the private board. In Part 2 I did a similar climb deliberately, with cross-validation reported beside every number.</td></tr>
+  </tbody>
+</table>
+
 <h2>Reproducibility</h2>
 <p>Part 1 is reproducible from the raw challenge files: <code>part1/scripts/check_data.py</code> verifies the data by checksum, seeds are fixed, and every notebook keeps its outputs so results can be read without running anything. The challenge data is not redistributed. Part 2 is rebuilt from the raw tables by a single script (<code>part2/release_best/run.py</code>, numpy and pandas only, about a second) and reproduces the submitted rankings on all three columns.</p>
 
